@@ -407,6 +407,10 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
   transition:transform .18s var(--ease),background .18s var(--ease),box-shadow .18s var(--ease)}
 .bksub:hover{transform:translateY(-1px);background:var(--navy-600);box-shadow:0 10px 24px rgba(16,29,50,.2)}
 .bkfine{font-size:10.5px;color:var(--ink-2);margin-top:10px}
+.prevnote{margin:22px 0 0;padding:14px 16px;border-radius:10px;background:var(--pink-100);
+  border:1px solid rgba(239,160,192,.55);color:var(--navy);font-size:12.5px;line-height:1.7;
+  transition:background .2s var(--ease),border-color .2s var(--ease)}
+.prevnote.hit{background:var(--pink-200);border-color:var(--pink)}
 .schedline,.pickedline{font-size:11.5px;color:var(--ink-2);margin:0 0 10px}
 .nextbox{background:var(--ivory-200);border-radius:12px;padding:16px 18px;margin-top:20px}
 .nextbox h3{margin:0 0 6px;font-size:13.5px}
@@ -557,7 +561,9 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
       <p ><span class="ar">نراجع طلبك ونتصل بك على نفس الرقم للتأكيد.</span><span class="en">We review your request and call you on the same number to confirm.</span></p>
       <p><span class="ar">إذا احتجت تغيير الموعد، راسلنا على واتساب <b>01131567813</b>.</span><span class="en">If you need to change the time, message us on WhatsApp <b>01131567813</b>.</span></p>
     </div>
-  </form></div>
+  </form>
+    <p class="prevnote" id="prevnote"><span class="ar">هذه معاينة فقط — لا يُرسَل أي حجز من هنا. الحجز الفعلي من موقع العيادة.</span><span class="en">Preview only — no appointment is sent from here. Real booking is on the clinic site.</span></p>
+  </div>
 </div></section>
 </main>
 <footer class="ftr"><div class="ftr__in">
@@ -1000,6 +1006,25 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
   }
 })();
 </script>
-
+<script>
+(function(){
+  var f=document.getElementById('bkform');
+  var note=document.getElementById('prevnote');
+  function flash(){ if(note){ note.classList.add('hit'); setTimeout(function(){note.classList.remove('hit');},600); } }
+  if(f){
+    f.addEventListener('submit',function(e){ e.preventDefault(); e.stopImmediatePropagation(); flash(); return false; },true);
+  }
+  var rawOpen=window.open;
+  window.open=function(u){
+    if(typeof u==='string' && /wa\.me|whatsapp|script\.google\.com|api\.whatsapp/i.test(u)){ flash(); return null; }
+    return rawOpen.apply(window,arguments);
+  };
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a'); if(!a) return;
+    var h=a.getAttribute('href')||'';
+    if(/wa\.me|whatsapp|script\.google\.com/i.test(h)){ e.preventDefault(); flash(); }
+  },true);
+})();
+</script>
 </body>
 </html>
