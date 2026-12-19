@@ -275,22 +275,21 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
 .sp__i:first-child{border-inline-start:0}
 .sp__n{font-family:var(--d);font-weight:700;font-size:14px;color:var(--gold);letter-spacing:.06em;line-height:1}
 .sp__r{display:block;width:24px;height:1px;background:rgba(16,29,50,.20);transition:width .24s var(--ease),background .24s var(--ease)}
-.sp__t{font-family:var(--d);font-weight:700;font-size:clamp(14px,1.5vw,17px);line-height:1.35;color:var(--navy)}
+.sp__t{font-family:var(--d);font-weight:700;font-size:clamp(14px,1.5vw,17px);line-height:1.35;color:var(--navy);margin-top:auto}
 .sp__i:hover{background:var(--ivory-100)}
 .sp__i:hover .sp__r{width:40px;background:var(--pink)}
 
 /* --- why band (pink ground) ----------------------------------------- */
-.why{position:relative;overflow:hidden;background:linear-gradient(100deg,var(--pink-100) 0%,var(--pink-200) 46%,var(--blue-100) 100%)}
-.why::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;
-  background:rgba(239,160,192,.30);inset-inline-end:-90px;top:-110px;filter:blur(30px);pointer-events:none}
+.why{position:relative;overflow:hidden;background:#F5CCDC}
+
 .why__in{position:relative;z-index:2;display:grid;grid-template-columns:1fr;gap:20px;
   max-width:1320px;margin:0 auto;padding:clamp(34px,5vw,60px) clamp(16px,3vw,34px)}
 .why__h{font-size:clamp(21px,2.5vw,32px);line-height:1.34;color:var(--navy)}
 .why__p{margin:10px 0 0;font-size:12.5px;line-height:1.8;color:var(--navy-60);max-width:42ch}
-.why__pts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.why__pt{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
-.why__pt .ic{width:26px;height:26px;color:var(--navy)}
-.why__pt span{font-size:10.5px;line-height:1.4;color:var(--navy-60)}
+.why__pts{display:grid;grid-template-columns:1fr;gap:0}
+.why__pt{display:block;padding:14px 0;border-top:1px solid rgba(16,29,50,.14)}
+.why__pt:first-child{border-top:0;padding-top:0}
+.why__pt span{font-family:var(--d);font-weight:700;font-size:clamp(15px,1.6vw,18px);line-height:1.4;color:var(--navy)}
 
 /* --- cards: doctors / services / photos ----------------------------- */
 .grid{display:grid;gap:16px;margin-top:26px}
@@ -330,6 +329,9 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
 .ph--empty svg{width:32px;height:32px;color:rgba(16,29,50,.30)}
 .ph--empty span{font-size:9.5px;letter-spacing:.14em;color:rgba(16,29,50,.44)}
 .doc .ph{border-radius:0;border:0;border-bottom:1px solid var(--rule)}
+.ph--mono{background:linear-gradient(#F3EADC,#EBE0CD);box-shadow:inset 0 0 0 1px rgba(217,185,120,.55);display:grid;place-items:center}
+.ph__mono{font-family:var(--d);font-weight:700;font-size:clamp(24px,2.6vw,32px);color:var(--navy);
+  opacity:.5;letter-spacing:.04em}
 
 /* --- page banner ---------------------------------------------------- */
 .banner{position:relative;background:var(--navy);color:var(--ivory);overflow:hidden;
@@ -439,13 +441,11 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
   .hero__txt{display:flex;flex-direction:column;justify-content:center;padding-block:clamp(40px,4vw,64px);
     padding-inline-end:clamp(22px,3vw,44px)}
   .hero__cta{align-self:flex-start}
-  .hero__h .ln{display:block}
   .hero__ph{height:auto;min-height:clamp(420px,34vw,520px)}
   .why__in{grid-template-columns:1fr 1.15fr;align-items:center;gap:clamp(24px,4vw,60px)}
-  .why__pts{gap:26px}
-  .why__pt{flex-direction:row;text-align:start;gap:11px}
-  .why__pt .ic{width:30px;height:30px}
-  .why__pt span{font-size:12.5px}
+  .why__pts{grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,44px)}
+  .why__pt{padding:0;border-top:0;border-inline-start:1px solid rgba(16,29,50,.14);padding-inline-start:clamp(16px,2vw,26px)}
+  .why__pt:first-child{border-inline-start:0;padding-inline-start:0}
   .grid--docs{grid-template-columns:repeat(4,1fr);gap:18px}
   .grid--svc{grid-template-columns:repeat(3,1fr);gap:18px}
   .split{grid-template-columns:1fr 1.1fr;gap:clamp(28px,4vw,64px)}
@@ -468,7 +468,7 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
   .hd__nav a{padding:11px 2px;font-size:13.5px;color:var(--navy);border-bottom:1px solid var(--rule)}
   .hd__nav a::after{display:none}
   .util__addr{max-width:44vw}
-  .hero__h .ln{display:inline}
+
   .doc .ph{aspect-ratio:16/10}
   .gal{grid-template-columns:repeat(2,1fr)}
 }
@@ -508,7 +508,7 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
   <button class="hd__burger" type="button" aria-label="القائمة" aria-expanded="false"><span></span></button>
 </div></header>
 <main class="pg">
-<section class="banner"><div class="banner__bg"><figure class="ph " style="--r:16/5;--focus:50% 45%"><img src="/img/clinic-corridor.jpg" alt="عيادة لافام" loading="eager" fetchpriority="high" decoding="async"></figure></div><div class="banner__scrim" aria-hidden="true"></div>
+<section class="banner"><div class="banner__bg"><figure class="ph " style="--r:16/5;--focus:50% 45%"><img src="/img/clinic-waiting.jpg" alt="عيادة لافام" loading="eager" fetchpriority="high" decoding="async"></figure></div><div class="banner__scrim" aria-hidden="true"></div>
   <div class="wrap banner__in">
     <h1><span class="ar">د. جمال السيد</span><span class="en">Dr. Gamal El-Sayed</span></h1>
     <p><span class="ar">طب الأجنة (4D)</span><span class="en">Fetal medicine (4D)</span></p>
@@ -523,7 +523,7 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
     <p style="margin-top:18px"><a class="btn btn--navy" href="/book/"><span class="ar">احجز موعد</span><span class="en">Book an appointment</span></a>
     <a class="btn btn--ghost" href="/doctors/" style="margin-inline-start:8px"><span class="ar">كل الأطباء</span><span class="en">All doctors</span></a></p>
   </div>
-  <figure class="ph ph--empty rv" style="--r:4/3.4;--focus:50% 35%" role="img" aria-label="صورة الطبيب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"><rect x="3.4" y="5.4" width="17.2" height="13.2" rx="2.4"/><circle cx="8.6" cy="10" r="1.6"/><path d="M3.8 16.6l4.4-4 3.6 3.2 3.2-2.8 4.8 4.4"/></svg><span><span class="ar">صورة الطبيب</span><span class="en">DOCTOR PHOTO</span></span></figure>
+  <figure class="ph ph--mono rv" style="--r:4/3.4;--focus:50% 35%" aria-hidden="true"><span class="ph__mono">ج س</span></figure>
 </div></section>
 <section class="call"><div class="call__glow" aria-hidden="true"></div><div class="call__in">
   <div class="rv">

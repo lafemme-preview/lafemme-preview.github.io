@@ -275,22 +275,21 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
 .sp__i:first-child{border-inline-start:0}
 .sp__n{font-family:var(--d);font-weight:700;font-size:14px;color:var(--gold);letter-spacing:.06em;line-height:1}
 .sp__r{display:block;width:24px;height:1px;background:rgba(16,29,50,.20);transition:width .24s var(--ease),background .24s var(--ease)}
-.sp__t{font-family:var(--d);font-weight:700;font-size:clamp(14px,1.5vw,17px);line-height:1.35;color:var(--navy)}
+.sp__t{font-family:var(--d);font-weight:700;font-size:clamp(14px,1.5vw,17px);line-height:1.35;color:var(--navy);margin-top:auto}
 .sp__i:hover{background:var(--ivory-100)}
 .sp__i:hover .sp__r{width:40px;background:var(--pink)}
 
 /* --- why band (pink ground) ----------------------------------------- */
-.why{position:relative;overflow:hidden;background:linear-gradient(100deg,var(--pink-100) 0%,var(--pink-200) 46%,var(--blue-100) 100%)}
-.why::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;
-  background:rgba(239,160,192,.30);inset-inline-end:-90px;top:-110px;filter:blur(30px);pointer-events:none}
+.why{position:relative;overflow:hidden;background:#F5CCDC}
+
 .why__in{position:relative;z-index:2;display:grid;grid-template-columns:1fr;gap:20px;
   max-width:1320px;margin:0 auto;padding:clamp(34px,5vw,60px) clamp(16px,3vw,34px)}
 .why__h{font-size:clamp(21px,2.5vw,32px);line-height:1.34;color:var(--navy)}
 .why__p{margin:10px 0 0;font-size:12.5px;line-height:1.8;color:var(--navy-60);max-width:42ch}
-.why__pts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.why__pt{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
-.why__pt .ic{width:26px;height:26px;color:var(--navy)}
-.why__pt span{font-size:10.5px;line-height:1.4;color:var(--navy-60)}
+.why__pts{display:grid;grid-template-columns:1fr;gap:0}
+.why__pt{display:block;padding:14px 0;border-top:1px solid rgba(16,29,50,.14)}
+.why__pt:first-child{border-top:0;padding-top:0}
+.why__pt span{font-family:var(--d);font-weight:700;font-size:clamp(15px,1.6vw,18px);line-height:1.4;color:var(--navy)}
 
 /* --- cards: doctors / services / photos ----------------------------- */
 .grid{display:grid;gap:16px;margin-top:26px}
@@ -330,6 +329,9 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
 .ph--empty svg{width:32px;height:32px;color:rgba(16,29,50,.30)}
 .ph--empty span{font-size:9.5px;letter-spacing:.14em;color:rgba(16,29,50,.44)}
 .doc .ph{border-radius:0;border:0;border-bottom:1px solid var(--rule)}
+.ph--mono{background:linear-gradient(#F3EADC,#EBE0CD);box-shadow:inset 0 0 0 1px rgba(217,185,120,.55);display:grid;place-items:center}
+.ph__mono{font-family:var(--d);font-weight:700;font-size:clamp(24px,2.6vw,32px);color:var(--navy);
+  opacity:.5;letter-spacing:.04em}
 
 /* --- page banner ---------------------------------------------------- */
 .banner{position:relative;background:var(--navy);color:var(--ivory);overflow:hidden;
@@ -439,13 +441,11 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
   .hero__txt{display:flex;flex-direction:column;justify-content:center;padding-block:clamp(40px,4vw,64px);
     padding-inline-end:clamp(22px,3vw,44px)}
   .hero__cta{align-self:flex-start}
-  .hero__h .ln{display:block}
   .hero__ph{height:auto;min-height:clamp(420px,34vw,520px)}
   .why__in{grid-template-columns:1fr 1.15fr;align-items:center;gap:clamp(24px,4vw,60px)}
-  .why__pts{gap:26px}
-  .why__pt{flex-direction:row;text-align:start;gap:11px}
-  .why__pt .ic{width:30px;height:30px}
-  .why__pt span{font-size:12.5px}
+  .why__pts{grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,44px)}
+  .why__pt{padding:0;border-top:0;border-inline-start:1px solid rgba(16,29,50,.14);padding-inline-start:clamp(16px,2vw,26px)}
+  .why__pt:first-child{border-inline-start:0;padding-inline-start:0}
   .grid--docs{grid-template-columns:repeat(4,1fr);gap:18px}
   .grid--svc{grid-template-columns:repeat(3,1fr);gap:18px}
   .split{grid-template-columns:1fr 1.1fr;gap:clamp(28px,4vw,64px)}
@@ -468,7 +468,7 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
   .hd__nav a{padding:11px 2px;font-size:13.5px;color:var(--navy);border-bottom:1px solid var(--rule)}
   .hd__nav a::after{display:none}
   .util__addr{max-width:44vw}
-  .hero__h .ln{display:inline}
+
   .doc .ph{aspect-ratio:16/10}
   .gal{grid-template-columns:repeat(2,1fr)}
 }
@@ -541,15 +541,15 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
     <p class="why__p"><span class="ar">رعاية تخصصية في مكان واحد، من أول زيارة إلى آخر متابعة.</span><span class="en">Specialist care in one place, from the first visit to the last follow-up.</span></p>
   </div>
   <div class="why__pts">
-    <div class="why__pt rv"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.3 19 6.1v5.3c0 4.2-2.9 7.4-7 9.3-4.1-1.9-7-5.1-7-9.3V6.1Z"/><path d="M9 12l2 2 4-4"/></svg><span><span class="ar">أطباء استشاريون</span><span class="en">Consultant doctors</span></span></div>
-    <div class="why__pt rv"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3.2"/><circle cx="16" cy="10" r="2.4"/><path d="M3.5 19c.7-3 2.9-4.6 5.5-4.6s4.8 1.6 5.5 4.6"/><path d="M15 14.6c2.2.1 3.9 1.5 4.5 4.4"/></svg><span><span class="ar">فريق طبي متكامل</span><span class="en">One medical team</span></span></div>
-    <div class="why__pt rv"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.4S4.6 16 4.6 10.4A3.9 3.9 0 0 1 12 8.5a3.9 3.9 0 0 1 7.4 1.9c0 5.6-7.4 10-7.4 10Z"/></svg><span><span class="ar">بيئة مطمئنة</span><span class="en">A calm environment</span></span></div>
+    <div class="why__pt rv"><span><span class="ar">أطباء استشاريون</span><span class="en">Consultant doctors</span></span></div>
+    <div class="why__pt rv"><span><span class="ar">فريق طبي متكامل</span><span class="en">One medical team</span></span></div>
+    <div class="why__pt rv"><span><span class="ar">بيئة مطمئنة</span><span class="en">A calm environment</span></span></div>
   </div>
 </div></section>
 <section class="band band--ivory"><div class="wrap">
   <p class="eyebrow rv"><i aria-hidden="true"></i><span class="ar">الأطباء</span><span class="en">Our Doctors</span></p>
   <h2 class="h2 rv"><span class="ar">من سيعتني بك</span><span class="en">The people who will care for you</span></h2>
-  <div class="grid grid--docs"><article class="doc rv"><figure class="ph ph--empty doc__ph" style="--r:4/3.4;--focus:50% 35%" role="img" aria-label="صورة الطبيب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"><rect x="3.4" y="5.4" width="17.2" height="13.2" rx="2.4"/><circle cx="8.6" cy="10" r="1.6"/><path d="M3.8 16.6l4.4-4 3.6 3.2 3.2-2.8 4.8 4.4"/></svg><span><span class="ar">صورة الطبيب</span><span class="en">DOCTOR PHOTO</span></span></figure><div class="doc__b"><h3 class="doc__n">د. هشام قدرى</h3><p class="doc__s">نساء وتوليد</p><p class="doc__w">السبت · ٤ م</p><div class="doc__acts"><a class="doc__btn" href="/doctors/hesham/"><span class="ar">الملف الشخصي</span><span class="en">View Profile</span></a><a class="doc__btn doc__btn--pink" href="/book/"><span class="ar">احجز موعد</span><span class="en">Book</span></a></div></div></article><article class="doc rv"><figure class="ph ph--empty doc__ph" style="--r:4/3.4;--focus:50% 35%" role="img" aria-label="صورة الطبيب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"><rect x="3.4" y="5.4" width="17.2" height="13.2" rx="2.4"/><circle cx="8.6" cy="10" r="1.6"/><path d="M3.8 16.6l4.4-4 3.6 3.2 3.2-2.8 4.8 4.4"/></svg><span><span class="ar">صورة الطبيب</span><span class="en">DOCTOR PHOTO</span></span></figure><div class="doc__b"><h3 class="doc__n">د. أمنية فتحي</h3><p class="doc__s">نساء وتوليد</p><p class="doc__w">الخميس · ١٢ م</p><div class="doc__acts"><a class="doc__btn" href="/doctors/omnia/"><span class="ar">الملف الشخصي</span><span class="en">View Profile</span></a><a class="doc__btn doc__btn--pink" href="/book/"><span class="ar">احجز موعد</span><span class="en">Book</span></a></div></div></article><article class="doc rv"><figure class="ph ph--empty doc__ph" style="--r:4/3.4;--focus:50% 35%" role="img" aria-label="صورة الطبيب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"><rect x="3.4" y="5.4" width="17.2" height="13.2" rx="2.4"/><circle cx="8.6" cy="10" r="1.6"/><path d="M3.8 16.6l4.4-4 3.6 3.2 3.2-2.8 4.8 4.4"/></svg><span><span class="ar">صورة الطبيب</span><span class="en">DOCTOR PHOTO</span></span></figure><div class="doc__b"><h3 class="doc__n">د. جمال السيد</h3><p class="doc__s">طب الأجنة (4D)</p><p class="doc__w">الأحد · ١ م</p><div class="doc__acts"><a class="doc__btn" href="/doctors/gamal/"><span class="ar">الملف الشخصي</span><span class="en">View Profile</span></a><a class="doc__btn doc__btn--pink" href="/book/"><span class="ar">احجز موعد</span><span class="en">Book</span></a></div></div></article><article class="doc rv"><figure class="ph ph--empty doc__ph" style="--r:4/3.4;--focus:50% 35%" role="img" aria-label="صورة الطبيب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"><rect x="3.4" y="5.4" width="17.2" height="13.2" rx="2.4"/><circle cx="8.6" cy="10" r="1.6"/><path d="M3.8 16.6l4.4-4 3.6 3.2 3.2-2.8 4.8 4.4"/></svg><span><span class="ar">صورة الطبيب</span><span class="en">DOCTOR PHOTO</span></span></figure><div class="doc__b"><h3 class="doc__n">د. مروة صلاح</h3><p class="doc__s">الباطنة والغدد الصماء</p><p class="doc__w">الاثنين · ١٢ م</p><div class="doc__acts"><a class="doc__btn" href="/doctors/marwa/"><span class="ar">الملف الشخصي</span><span class="en">View Profile</span></a><a class="doc__btn doc__btn--pink" href="/book/"><span class="ar">احجز موعد</span><span class="en">Book</span></a></div></div></article></div>
+  <div class="grid grid--docs"><article class="doc rv"><figure class="ph ph--mono doc__ph" style="--r:4/3.4;--focus:50% 35%" aria-hidden="true"><span class="ph__mono">ه ق</span></figure><div class="doc__b"><h3 class="doc__n">د. هشام قدرى</h3><p class="doc__s">نساء وتوليد</p><p class="doc__w">السبت · ٤ م</p><div class="doc__acts"><a class="doc__btn" href="/doctors/hesham/"><span class="ar">الملف الشخصي</span><span class="en">View Profile</span></a><a class="doc__btn doc__btn--pink" href="/book/"><span class="ar">احجز موعد</span><span class="en">Book</span></a></div></div></article><article class="doc rv"><figure class="ph ph--mono doc__ph" style="--r:4/3.4;--focus:50% 35%" aria-hidden="true"><span class="ph__mono">أ ف</span></figure><div class="doc__b"><h3 class="doc__n">د. أمنية فتحي</h3><p class="doc__s">نساء وتوليد</p><p class="doc__w">الخميس · ١٢ م</p><div class="doc__acts"><a class="doc__btn" href="/doctors/omnia/"><span class="ar">الملف الشخصي</span><span class="en">View Profile</span></a><a class="doc__btn doc__btn--pink" href="/book/"><span class="ar">احجز موعد</span><span class="en">Book</span></a></div></div></article><article class="doc rv"><figure class="ph ph--mono doc__ph" style="--r:4/3.4;--focus:50% 35%" aria-hidden="true"><span class="ph__mono">ج س</span></figure><div class="doc__b"><h3 class="doc__n">د. جمال السيد</h3><p class="doc__s">طب الأجنة (4D)</p><p class="doc__w">الأحد · ١ م</p><div class="doc__acts"><a class="doc__btn" href="/doctors/gamal/"><span class="ar">الملف الشخصي</span><span class="en">View Profile</span></a><a class="doc__btn doc__btn--pink" href="/book/"><span class="ar">احجز موعد</span><span class="en">Book</span></a></div></div></article><article class="doc rv"><figure class="ph ph--mono doc__ph" style="--r:4/3.4;--focus:50% 35%" aria-hidden="true"><span class="ph__mono">م ص</span></figure><div class="doc__b"><h3 class="doc__n">د. مروة صلاح</h3><p class="doc__s">الباطنة والغدد الصماء</p><p class="doc__w">الاثنين · ١٢ م</p><div class="doc__acts"><a class="doc__btn" href="/doctors/marwa/"><span class="ar">الملف الشخصي</span><span class="en">View Profile</span></a><a class="doc__btn doc__btn--pink" href="/book/"><span class="ar">احجز موعد</span><span class="en">Book</span></a></div></div></article></div>
   <p style="margin-top:22px"><a class="btn btn--ghost" href="/doctors/"><span class="ar">كل الأطباء</span><span class="en">All our doctors</span></a></p>
 </div></section>
 <section class="band band--warm"><div class="wrap">
