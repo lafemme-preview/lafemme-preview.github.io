@@ -1,0 +1,139 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>الحجز — La Femme Clinics</title>
+<link rel="icon" href="/img/logo-mark.png"><style>
+:root{--navy:#040B1A;--blue:#323F59;--cream:#EFE7DE;--card:#F8F3EC;--hair:#DED4C6;
+--f11:11px;--f13:13px;--f15:15px;--f17:17px;--f21:21px;--f26:26px;--f30:30px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--cream);color:var(--navy);font-family:'Cairo',system-ui,sans-serif;font-weight:500;font-size:var(--f15);line-height:1.55;-webkit-font-smoothing:antialiased}
+html[lang=en] body{font-family:'Inter',system-ui,sans-serif;font-weight:400}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+html[lang=ar] .en{display:none!important}
+html[lang=en] .ar{display:none!important}
+html[lang=en] .ar-num{display:none}
+html[lang=en] .en-num{display:inline}
+.en-num{display:none}
+h1,h2,h3{font-weight:800;line-height:1.05;letter-spacing:-.02em}
+html[lang=en] h1,html[lang=en] h2{font-weight:700;letter-spacing:-.03em}
+.shell{max-width:1180px;margin:0 auto;padding:0 16px}
+@media(min-width:900px){.shell{padding:0 32px}}
+
+/* top bar */
+.top{background:#F8F3EC;border-bottom:1px solid var(--hair);position:sticky;top:0;z-index:20}
+.top__in{display:flex;align-items:center;gap:10px;min-height:54px}
+.logo{display:flex;align-items:center;gap:8px;margin-inline-end:auto}
+.logo img{width:26px;height:auto}
+.logo b{font-size:var(--f17);font-weight:800;letter-spacing:-.01em}
+html[lang=en] .logo b{font-weight:700}
+.top__nav{display:none;gap:22px;font-size:var(--f13);font-weight:600}
+@media(min-width:900px){.top__nav{display:flex}}
+.top__tools{display:flex;align-items:center;gap:8px}
+.lang{font-family:'Inter',sans-serif;font-size:var(--f11);font-weight:700;letter-spacing:.1em;border:1px solid var(--hair);border-radius:999px;padding:6px 10px}
+.tel{display:none;font-size:var(--f13);font-weight:700;text-align:end;line-height:1.25}
+.tel small{display:block;font-size:10px;font-weight:500;opacity:.6}
+@media(min-width:900px){.tel{display:block}}
+.burger{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--hair);border-radius:10px}
+@media(min-width:900px){.burger{display:none}}
+.burger i{display:block;width:15px;height:2px;background:var(--navy);box-shadow:0 -5px 0 var(--navy),0 5px 0 var(--navy)}
+
+/* pills + buttons */
+.pill{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 20px;border-radius:999px;background:var(--blue);color:#fff;font-size:var(--f15);font-weight:700}
+html[lang=en] .pill{font-weight:600}
+.pill--ghost{background:transparent;color:var(--navy);border:1px solid rgba(6,20,40,.28);font-weight:600}
+.pill--sm{min-height:34px;padding:0 13px;font-size:var(--f11)}
+.chip{display:inline-flex;align-items:center;gap:6px;background:#E6DDCF;color:var(--navy);border-radius:999px;padding:8px 13px;font-size:var(--f13);font-weight:600;white-space:nowrap}
+.tag{display:inline-flex;align-items:center;gap:6px;background:#E6DDCF;border-radius:999px;padding:6px 11px;font-size:var(--f11);font-weight:700}
+.tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--blue)}
+
+/* hero */
+.hero{padding:14px 0 0}
+.hero__grid{display:grid;gap:12px}
+@media(min-width:900px){.hero__grid{grid-template-columns:1fr 1fr;gap:16px}}
+.hcard{background:var(--card);border-radius:22px;padding:18px;min-width:0}
+.hero__grid>*{min-width:0}
+.rail,.chips{min-width:0;max-width:100%}
+.hcard h1{font-size:var(--f30);margin:12px 0 10px}
+@media(min-width:900px){.hcard h1{font-size:46px;margin:16px 0 14px}}
+.hcard p{font-size:var(--f15);line-height:1.55;opacity:.8;max-width:34ch}
+.hbtns{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;border-top:1px solid var(--hair);margin-top:18px;padding-top:14px}
+.stats b{display:block;font-size:var(--f26);font-weight:800;line-height:1}
+.stats span{display:block;font-size:var(--f11);opacity:.65;margin-top:5px;font-weight:600}
+.chips{display:flex;gap:6px;overflow-x:auto;margin-top:14px;padding-bottom:2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.photo{position:relative;border-radius:22px;overflow:hidden;min-height:300px;background:var(--navy)}
+.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+@media(min-width:900px){.photo{min-height:520px}}
+.photo__chip{position:absolute;background:rgba(251,249,245,.94);border-radius:999px;padding:7px 12px;font-size:var(--f11);font-weight:700;display:flex;align-items:center;gap:6px}
+.photo__chip--tr{top:12px;inset-inline-end:12px}
+.photo__chip--bl{bottom:12px;inset-inline-start:12px;background:rgba(6,20,40,.72);color:#fff}
+.dot{width:6px;height:6px;border-radius:50%;background:#3FA66B}
+
+/* specializations */
+.sec{padding:26px 0 0}
+.sec__head{display:grid;gap:8px;margin-bottom:14px}
+.sec__head h2{font-size:var(--f26)}
+.sec__head p{font-size:var(--f13);opacity:.7;max-width:30ch}
+@media(min-width:900px){.sec__head{grid-template-columns:1fr 1fr;align-items:end}.sec__head p{justify-self:end;text-align:end}}
+.rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.card{position:relative;flex:0 0 auto;border-radius:20px;overflow:hidden;scroll-snap-align:start;background:var(--navy)}
+.card--wide{width:150px;height:212px}
+.card--thin{width:38px;height:212px}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card__veil{position:absolute;inset:0;background:linear-gradient(to top,rgba(6,20,40,.86) 0%,rgba(6,20,40,.35) 46%,rgba(6,20,40,.05) 72%)}
+.card__n{position:absolute;top:12px;inset-inline-start:12px;color:rgba(255,255,255,.72);font-size:var(--f11);font-weight:700;letter-spacing:.08em}
+.card__b{position:absolute;inset-inline:9px;bottom:9px;color:#fff}
+.card__b h3{font-size:15px;margin-bottom:3px;line-height:1.15}
+.card__b p{font-size:9.5px;line-height:1.35;opacity:.85;margin-bottom:8px}
+.card--thin .card__b{inset-inline:auto;inset-block:auto;bottom:9px;inset-inline-start:50%;transform:translateX(50%)}
+html[lang=en] .card--thin .card__b{transform:translateX(50%)}
+.card--thin h3{writing-mode:vertical-rl;text-orientation:mixed;font-size:10px;letter-spacing:0;white-space:nowrap}
+html[dir=rtl] .card--thin h3{writing-mode:vertical-rl}
+
+/* pills block */
+.pillgrid{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+
+/* footer */
+.foot{margin-top:30px;background:var(--navy) url(/img/silk.jpg) center/cover no-repeat;color:#EFEAE0;padding:26px 0 30px;border-radius:22px 22px 0 0;position:relative;overflow:hidden}
+.foot::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,11,26,.62),rgba(4,11,26,.9))}
+.foot__in{position:relative}
+.foot__in{display:grid;gap:14px;font-size:var(--f13);line-height:1.7}
+.foot b{display:block;font-size:var(--f11);letter-spacing:.08em;text-transform:uppercase;opacity:.55;margin-bottom:5px}
+.foot a{color:#fff}
+@media(min-width:900px){.foot__in{grid-template-columns:1.4fr 1fr 1fr}}
+</style></head><body><header class="top"><div class="shell top__in">
+<a class="logo" href="/v1/"><img src="/img/logo-mark.png" alt=""><b>La Femme</b></a>
+<nav class="top__nav"><a href="/v1/"><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="/v1/#sp"><span class="ar">التخصصات</span><span class="en">Specialties</span></a><a href="/v1/#doc"><span class="ar">الأطباء</span><span class="en">Doctors</span></a><a href="/v1/book/"><span class="ar">الحجز</span><span class="en">Booking</span></a></nav>
+<div class="top__tools">
+<p class="tel"><span dir="ltr">01131567813</span><small><span class="ar">السبت - الخميس، ١٢ م - ٩ م</span><span class="en">Sat - Thu, 12 - 9 PM</span></small></p>
+<button class="lang" data-lang type="button">EN</button>
+<a class="pill pill--sm" href="/v1/book/"><span class="ar">احجز</span><span class="en">Book</span></a>
+<button class="burger" type="button" aria-label="Menu"><i></i></button>
+</div></div></header><section class="hero"><div class="shell">
+<div class="hcard" style="max-width:720px">
+<span class="tag"><span class="ar">الحجز</span><span class="en">Booking</span></span>
+<h1 style="font-size:var(--f26)"><span class="ar">احجز موعدك</span><span class="en">Book your visit</span></h1>
+<p><span class="ar">اختر التخصص والطبيب، ثم اليوم والساعة.</span><span class="en">Choose the specialty and the doctor, then the day and hour.</span></p>
+<form id="bkform" style="margin-top:16px" novalidate>
+<p id="bknote" style="border:1px dashed #D9B978;border-radius:12px;padding:11px 12px;font-size:var(--f13);font-weight:700;line-height:1.6;margin-bottom:16px"><span class="ar">هذه معاينة فقط — لا يُرسَل أي حجز من هنا. الحجز الفعلي على واتساب أو على أرقام العيادة.</span><span class="en">Preview only — no appointment is sent from here. Real booking is on WhatsApp or the clinic's numbers.</span></p>
+<p style="font-size:var(--f11);font-weight:700;letter-spacing:.06em;opacity:.6;margin-bottom:8px"><span class="ar">التخصص</span><span class="en">Specialty</span></p>
+<div class="chips" style="flex-wrap:wrap;margin-top:0"><label class="chip"><input type="radio" name="sp" value="obgyn" style="position:absolute;opacity:0"><span><span class="ar">نساء وتوليد</span><span class="en">Obstetrics & gynaecology</span></span></label><label class="chip"><input type="radio" name="sp" value="fetal" style="position:absolute;opacity:0"><span><span class="ar">طب الأجنة (4D)</span><span class="en">Fetal medicine (4D)</span></span></label><label class="chip"><input type="radio" name="sp" value="endo" style="position:absolute;opacity:0"><span><span class="ar">الباطنة والغدد الصماء</span><span class="en">Internal medicine & endocrinology</span></span></label><label class="chip"><input type="radio" name="sp" value="psych" style="position:absolute;opacity:0"><span><span class="ar">الصحة النفسية</span><span class="en">Mental health</span></span></label><label class="chip"><input type="radio" name="sp" value="rheum" style="position:absolute;opacity:0"><span><span class="ar">الأمراض الروماتيزمية والمناعية</span><span class="en">Rheumatology & immunology</span></span></label><label class="chip"><input type="radio" name="sp" value="neuro" style="position:absolute;opacity:0"><span><span class="ar">رسم الأعصاب وتخطيط العضلات</span><span class="en">Neurophysiology & EMG</span></span></label><label class="chip"><input type="radio" name="sp" value="peds" style="position:absolute;opacity:0"><span><span class="ar">أطفال ورضاعة طبيعية</span><span class="en">Paediatrics & breastfeeding</span></span></label><label class="chip"><input type="radio" name="sp" value="assess" style="position:absolute;opacity:0"><span><span class="ar">قياسات نفسية</span><span class="en">Psychological assessment</span></span></label><label class="chip"><input type="radio" name="sp" value="surg" style="position:absolute;opacity:0"><span><span class="ar">جراحات السمنة والثدى وتنسيق القوام</span><span class="en">Obesity, breast & body contouring surgery</span></span></label><label class="chip"><input type="radio" name="sp" value="nutrition" style="position:absolute;opacity:0"><span><span class="ar">التغذية العلاجية</span><span class="en">Clinical nutrition</span></span></label></div>
+<p style="font-size:var(--f11);font-weight:700;letter-spacing:.06em;opacity:.6;margin:16px 0 8px"><span class="ar">اليوم</span><span class="en">Day</span></p>
+<div class="chips" style="flex-wrap:wrap;margin-top:0"><label class="chip"><input type="radio" name="dy" value="sat" style="position:absolute;opacity:0"><span><span class="ar">السبت</span><span class="en">Saturday</span></span></label><label class="chip"><input type="radio" name="dy" value="sun" style="position:absolute;opacity:0"><span><span class="ar">الأحد</span><span class="en">Sunday</span></span></label><label class="chip"><input type="radio" name="dy" value="mon" style="position:absolute;opacity:0"><span><span class="ar">الاثنين</span><span class="en">Monday</span></span></label><label class="chip"><input type="radio" name="dy" value="tue" style="position:absolute;opacity:0"><span><span class="ar">الثلاثاء</span><span class="en">Tuesday</span></span></label><label class="chip"><input type="radio" name="dy" value="wed" style="position:absolute;opacity:0"><span><span class="ar">الأربعاء</span><span class="en">Wednesday</span></span></label><label class="chip"><input type="radio" name="dy" value="thu" style="position:absolute;opacity:0"><span><span class="ar">الخميس</span><span class="en">Thursday</span></span></label><label class="chip"><input type="radio" name="dy" value="fri" style="position:absolute;opacity:0"><span><span class="ar">الجمعة</span><span class="en">Friday</span></span></label></div>
+<div style="margin-top:16px"><input id="n" type="text" placeholder="<span class="ar">الاسم</span><span class="en">Name</span>" style="width:100%;min-height:48px;border:1px solid var(--hair);border-radius:14px;padding:0 12px;font:inherit;background:#fff"></div>
+<div style="margin-top:10px"><input id="t" type="tel" dir="ltr" placeholder="<span class="ar">رقم الموبايل</span><span class="en">Mobile</span>" style="width:100%;min-height:48px;border:1px solid var(--hair);border-radius:14px;padding:0 12px;font:inherit;background:#fff"></div>
+<button class="pill" type="submit" style="margin-top:16px;width:100%;justify-content:center"><span class="ar">احجز موعدك</span><span class="en">Book your visit</span></button>
+</form></div></div></section><footer class="foot"><div class="shell foot__in">
+<div><b><span class="ar">العنوان</span><span class="en">Address</span></b><span class="ar">٨ شارع كلية الطب، ممر صيدلية أكسفورد، بجوار دار الأشعة، برج ميديكال تاور، الدور السابع، شقة ٧٠٥ — محطة الرمل، الإسكندرية</span><span class="en">8 Kolyat El-Teb St., Oxford Pharmacy passage, beside Dar El-Ashe'a, Medical Tower, 7th floor, apartment 705 — Raml Station, Alexandria</span></div>
+<div><b><span class="ar">التواصل</span><span class="en">Contact</span></b><a href="https://wa.me/201131567813" target="_blank" rel="noopener">WhatsApp 01131567813</a><br><a href="tel:+2034800285" dir="ltr">03 4800285</a></div>
+<div><b><span class="ar">الموقع</span><span class="en">Location</span></b><a href="https://maps.app.goo.gl/s7vwFybicxt8QHD89" target="_blank" rel="noopener"><span class="ar">افتح الخريطة</span><span class="en">Open the map</span></a></div>
+</div></footer>
+<script>(function(){document.addEventListener('click',function(e){var b=e.target.closest('[data-lang]');if(!b)return;
+var h=document.documentElement,x=h.lang==='ar'?'en':'ar';h.lang=x;h.dir=x==='ar'?'rtl':'ltr';
+document.querySelectorAll('[data-lang]').forEach(function(el){el.textContent=x==='ar'?'EN':'ع';});});
+var f=document.getElementById('bkform');if(f){f.addEventListener('submit',function(e){e.preventDefault();
+var p=document.getElementById('bknote');if(p){p.classList.add('hit');setTimeout(function(){p.classList.remove('hit')},700);}});}})();</script>
+</body></html>
