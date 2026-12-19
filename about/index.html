@@ -267,12 +267,14 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
 
 /* --- specialty bar -------------------------------------------------- */
 .sp{background:var(--ivory-200);border-top:1px solid var(--rule)}
-.sp__in{display:grid;grid-template-columns:repeat(6,1fr);max-width:1320px;margin:0 auto;
+.sp__in{display:grid;grid-template-columns:repeat(3,1fr);max-width:1320px;margin:0 auto;
   padding:0 clamp(6px,2vw,24px)}
 .sp__i{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:10px;
-  padding:clamp(22px,2.6vw,30px) 8px clamp(20px,2.4vw,26px);
-  border-inline-start:1px solid var(--hair);text-align:center;transition:background .2s var(--ease)}
-.sp__i:first-child{border-inline-start:0}
+  padding:clamp(20px,2.6vw,30px) 8px clamp(18px,2.4vw,26px);
+  border-top:1px solid var(--hair);border-inline-start:1px solid var(--hair);
+  text-align:center;transition:background .2s var(--ease)}
+.sp__i:nth-child(-n+3){border-top:0}
+.sp__i:nth-child(3n+1){border-inline-start:0}
 .sp__n{font-family:var(--d);font-weight:700;font-size:14px;color:var(--gold);letter-spacing:.06em;line-height:1}
 .sp__r{display:block;width:24px;height:1px;background:rgba(16,29,50,.20);transition:width .24s var(--ease),background .24s var(--ease)}
 .sp__t{font-family:var(--d);font-weight:700;font-size:clamp(14px,1.5vw,17px);line-height:1.35;color:var(--navy);margin-top:auto}
@@ -295,14 +297,15 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
 .grid{display:grid;gap:16px;margin-top:26px}
 .grid--docs{grid-template-columns:1fr}
 .grid--svc{grid-template-columns:1fr}
-.doc{background:var(--ivory-100);border:1px solid var(--rule);border-radius:14px;overflow:hidden;
-  display:flex;flex-direction:column;transition:transform .22s var(--ease),box-shadow .22s var(--ease),border-color .22s var(--ease)}
+.doc{background:var(--ivory-100);border:1px solid var(--hair);border-radius:var(--r-card);overflow:hidden;
+  display:flex;flex-direction:column;padding:20px 18px 18px;
+  transition:transform .22s var(--ease),box-shadow .22s var(--ease),border-color .22s var(--ease)}
 .doc:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(16,29,50,.09);border-color:rgba(16,29,50,.18)}
-.doc__b{padding:15px 16px 17px;display:flex;flex-direction:column;flex:1}
-.doc__n{margin:0;font-family:var(--d);font-weight:700;font-size:18px;color:var(--navy);line-height:1.3}
+.doc__b{display:flex;flex-direction:column;flex:1}
+.doc__n{margin:0;font-family:var(--d);font-weight:700;font-size:clamp(18px,1.7vw,20px);color:var(--navy);line-height:1.3}
 .doc__s{margin:5px 0 0;font-size:11.5px;color:var(--ink-2)}
 .doc__w{margin:6px 0 0;font-size:10.5px;color:var(--ink-2)}
-.doc__acts{display:flex;gap:8px;margin-top:auto;padding-top:15px;flex-wrap:wrap}
+.doc__acts{display:flex;gap:8px;margin-top:auto;padding-top:18px;flex-wrap:wrap}
 .doc__btn{font-size:10.5px;font-weight:600;padding:8px 13px;border-radius:999px;
   border:1px solid var(--navy-40);color:var(--navy);white-space:nowrap;
   transition:background .18s var(--ease),border-color .18s var(--ease),transform .18s var(--ease)}
@@ -328,7 +331,10 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
 .ph--empty{border:1px solid var(--rule)}
 .ph--empty svg{width:32px;height:32px;color:rgba(16,29,50,.30)}
 .ph--empty span{font-size:9.5px;letter-spacing:.14em;color:rgba(16,29,50,.44)}
-.doc .ph{border-radius:0;border:0;border-bottom:1px solid var(--rule)}
+.doc .ph{border-radius:8px;border:0;margin-bottom:16px}
+.doc__mark{width:38px;height:38px;border-radius:50%;border:1px solid rgba(217,185,120,.8);
+  display:grid;place-items:center;margin:0 0 14px}
+.doc__mark span{font-family:var(--d);font-weight:700;font-size:13px;color:var(--navy);opacity:.7;line-height:1}
 .ph--mono{background:linear-gradient(#F3EADC,#EBE0CD);box-shadow:inset 0 0 0 1px rgba(217,185,120,.55);display:grid;place-items:center}
 .ph__mono{font-family:var(--d);font-weight:700;font-size:clamp(24px,2.6vw,32px);color:var(--navy);
   opacity:.5;letter-spacing:.04em}
@@ -473,7 +479,6 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
   .hd__nav a::after{display:none}
   .util__addr{max-width:44vw}
 
-  .doc .ph{aspect-ratio:16/10}
   .gal{grid-template-columns:repeat(2,1fr)}
 }
 
