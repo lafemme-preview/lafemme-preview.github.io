@@ -69,6 +69,8 @@ html.lang-en .ar{display:none!important}
 .wrap{width:100%;max-width:var(--mw);margin:0 auto;padding-inline:var(--pad)}
 .sec{padding-block:var(--sy)}
 .sec--tint{background:var(--bg2)}
+.sec--cta{padding-top:0}
+.banner + .sec{padding-top:44px}
 h1,.h1,h2,.h2,h3,.h3,.brand__wm,.stat__n,.doc__n{font-family:'Cairo','Inter',sans-serif;font-weight:800;line-height:1.24;letter-spacing:0}
 html.lang-en h1,html.lang-en .h1,html.lang-en h2,html.lang-en .h2,html.lang-en h3,html.lang-en .h3,
 html.lang-en .brand__wm,html.lang-en .stat__n,html.lang-en .doc__n{
@@ -174,7 +176,7 @@ html.lang-en .doc__mono{font-family:'Inter',sans-serif;font-size:13px;letter-spa
 .visit__l{display:grid;gap:8px;font-size:15px;color:var(--ink2);line-height:1.8}
 .visit__l a{color:var(--blue)}
 /* navy cta */
-.navy{background:var(--ink);color:var(--bg);text-align:center;padding:44px 24px 40px;border-radius:14px;margin-block:var(--sy)}
+.navy{background:var(--ink);color:var(--bg);text-align:center;padding:44px 24px 40px;border-radius:14px;margin-block:0}
 .navy .h2{color:var(--bg)}
 .navy .lede{color:rgba(244,235,221,.8);margin:12px auto 24px}
 .navy .btn--solid{background:var(--bg);color:var(--ink);border-color:var(--bg)}
@@ -259,6 +261,7 @@ html.lang-en .cine__line{font-family:'Inter',sans-serif;font-weight:700;letter-s
  .cine__frame{aspect-ratio:3/4}
  .cine__line{padding:26px 24px}
  .cards--3{grid-template-columns:repeat(3,1fr)}
+ .cards--2{grid-template-columns:repeat(2,1fr)}
  .cards--4{grid-template-columns:repeat(4,1fr)}
 }
 </style><style>
@@ -332,22 +335,22 @@ html.lang-en .cine__line{font-family:'Inter',sans-serif;font-weight:700;letter-s
   <div class="hero__ph"><img src="/img/hero-room2.jpg" alt="عيادة لافام — محطة الرمل، الإسكندرية" fetchpriority="high" decoding="async"></div>
 </div></section>
 <div class="facts">
-  <div><b>١٠</b><span><span class="ar">تخصصات</span><span class="en">specialties</span></span></div>
-  <div><b>١١</b><span><span class="ar">طبيبا</span><span class="en">doctors</span></span></div>
-  <div><b>٦</b><span><span class="ar">أيام في الأسبوع</span><span class="en">days a week</span></span></div>
+  <div><b><span class="ar">١٠</span><span class="en">10</span></b><span><span class="ar">تخصصات</span><span class="en">specialties</span></span></div>
+  <div><b><span class="ar">فريق</span><span class="en">One</span></b><span><span class="ar">واحد</span><span class="en">team</span></span></div>
+  <div><b><span class="ar">٦</span><span class="en">6</span></b><span><span class="ar">أيام في الأسبوع</span><span class="en">days a week</span></span></div>
 </div><section class="sec"><div class="wrap">
   <p class="eyebrow"><span class="ar">التخصصات</span><span class="en">Specialties</span></p>
   <h2 class="h2" style="max-width:26ch"><span class="ar">كل تخصص بطبيبه ومواعيده</span><span class="en">Every specialty has its own doctor and hours</span></h2>
-  <div class="idx"><a href="/services/#obgyn"><span class="idx__n">٠١</span><span class="idx__b"><span class="idx__t"><span class="ar">نساء وتوليد</span><span class="en">Obstetrics & gynaecology</span></span>
-  <span class="idx__e">Obstetrics & gynaecology</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#fetal"><span class="idx__n">٠٢</span><span class="idx__b"><span class="idx__t"><span class="ar">طب الأجنة (4D)</span><span class="en">Fetal medicine (4D)</span></span>
-  <span class="idx__e">Fetal medicine (4D)</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#endo"><span class="idx__n">٠٣</span><span class="idx__b"><span class="idx__t"><span class="ar">الباطنة والغدد الصماء</span><span class="en">Internal medicine & endocrinology</span></span>
-  <span class="idx__e">Internal medicine & endocrinology</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#psych"><span class="idx__n">٠٤</span><span class="idx__b"><span class="idx__t"><span class="ar">الصحة النفسية</span><span class="en">Mental health</span></span>
-  <span class="idx__e">Mental health</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#rheum"><span class="idx__n">٠٥</span><span class="idx__b"><span class="idx__t"><span class="ar">الأمراض الروماتيزمية والمناعية</span><span class="en">Rheumatology & immunology</span></span>
-  <span class="idx__e">Rheumatology & immunology</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#neuro"><span class="idx__n">٠٦</span><span class="idx__b"><span class="idx__t"><span class="ar">رسم الأعصاب وتخطيط العضلات</span><span class="en">Neurophysiology & EMG</span></span>
-  <span class="idx__e">Neurophysiology & EMG</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#peds"><span class="idx__n">٠٧</span><span class="idx__b"><span class="idx__t"><span class="ar">أطفال ورضاعة طبيعية</span><span class="en">Paediatrics & breastfeeding</span></span>
-  <span class="idx__e">Paediatrics & breastfeeding</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#assess"><span class="idx__n">٠٨</span><span class="idx__b"><span class="idx__t"><span class="ar">قياسات نفسية</span><span class="en">Psychological assessment</span></span>
-  <span class="idx__e">Psychological assessment</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#surg"><span class="idx__n">٠٩</span><span class="idx__b"><span class="idx__t"><span class="ar">جراحات السمنة والثدى وتنسيق القوام</span><span class="en">Obesity, breast & body contouring surgery</span></span>
-  <span class="idx__e">Obesity, breast & body contouring surgery</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#nutrition"><span class="idx__n">١٠</span><span class="idx__b"><span class="idx__t"><span class="ar">التغذية العلاجية</span><span class="en">Clinical nutrition</span></span>
+  <div class="idx"><a href="/services/#obgyn"><span class="idx__n"><span class="ar">٠١</span><span class="en">01</span></span><span class="idx__b"><span class="idx__t"><span class="ar">نساء وتوليد</span><span class="en">Obstetrics & gynaecology</span></span>
+  <span class="idx__e">Obstetrics & gynaecology</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#fetal"><span class="idx__n"><span class="ar">٠٢</span><span class="en">02</span></span><span class="idx__b"><span class="idx__t"><span class="ar">طب الأجنة (4D)</span><span class="en">Fetal medicine (4D)</span></span>
+  <span class="idx__e">Fetal medicine (4D)</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#endo"><span class="idx__n"><span class="ar">٠٣</span><span class="en">03</span></span><span class="idx__b"><span class="idx__t"><span class="ar">الباطنة والغدد الصماء</span><span class="en">Internal medicine & endocrinology</span></span>
+  <span class="idx__e">Internal medicine & endocrinology</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#psych"><span class="idx__n"><span class="ar">٠٤</span><span class="en">04</span></span><span class="idx__b"><span class="idx__t"><span class="ar">الصحة النفسية</span><span class="en">Mental health</span></span>
+  <span class="idx__e">Mental health</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#rheum"><span class="idx__n"><span class="ar">٠٥</span><span class="en">05</span></span><span class="idx__b"><span class="idx__t"><span class="ar">الأمراض الروماتيزمية والمناعية</span><span class="en">Rheumatology & immunology</span></span>
+  <span class="idx__e">Rheumatology & immunology</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#neuro"><span class="idx__n"><span class="ar">٠٦</span><span class="en">06</span></span><span class="idx__b"><span class="idx__t"><span class="ar">رسم الأعصاب وتخطيط العضلات</span><span class="en">Neurophysiology & EMG</span></span>
+  <span class="idx__e">Neurophysiology & EMG</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#peds"><span class="idx__n"><span class="ar">٠٧</span><span class="en">07</span></span><span class="idx__b"><span class="idx__t"><span class="ar">أطفال ورضاعة طبيعية</span><span class="en">Paediatrics & breastfeeding</span></span>
+  <span class="idx__e">Paediatrics & breastfeeding</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#assess"><span class="idx__n"><span class="ar">٠٨</span><span class="en">08</span></span><span class="idx__b"><span class="idx__t"><span class="ar">قياسات نفسية</span><span class="en">Psychological assessment</span></span>
+  <span class="idx__e">Psychological assessment</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#surg"><span class="idx__n"><span class="ar">٠٩</span><span class="en">09</span></span><span class="idx__b"><span class="idx__t"><span class="ar">جراحات السمنة والثدى وتنسيق القوام</span><span class="en">Obesity, breast & body contouring surgery</span></span>
+  <span class="idx__e">Obesity, breast & body contouring surgery</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#nutrition"><span class="idx__n"><span class="ar">١٠</span><span class="en">10</span></span><span class="idx__b"><span class="idx__t"><span class="ar">التغذية العلاجية</span><span class="en">Clinical nutrition</span></span>
   <span class="idx__e">Clinical nutrition</span></span><span class="idx__go" aria-hidden="true">←</span></a></div>
   <p style="margin-top:24px"><a class="btn btn--ghost" href="/services/"><span class="ar">كل التخصصات</span><span class="en">All specialties</span></a></p>
 </div></section><section class="sec sec--tint"><div class="wrap">

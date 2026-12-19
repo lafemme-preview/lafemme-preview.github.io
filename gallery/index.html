@@ -69,6 +69,8 @@ html.lang-en .ar{display:none!important}
 .wrap{width:100%;max-width:var(--mw);margin:0 auto;padding-inline:var(--pad)}
 .sec{padding-block:var(--sy)}
 .sec--tint{background:var(--bg2)}
+.sec--cta{padding-top:0}
+.banner + .sec{padding-top:44px}
 h1,.h1,h2,.h2,h3,.h3,.brand__wm,.stat__n,.doc__n{font-family:'Cairo','Inter',sans-serif;font-weight:800;line-height:1.24;letter-spacing:0}
 html.lang-en h1,html.lang-en .h1,html.lang-en h2,html.lang-en .h2,html.lang-en h3,html.lang-en .h3,
 html.lang-en .brand__wm,html.lang-en .stat__n,html.lang-en .doc__n{
@@ -174,7 +176,7 @@ html.lang-en .doc__mono{font-family:'Inter',sans-serif;font-size:13px;letter-spa
 .visit__l{display:grid;gap:8px;font-size:15px;color:var(--ink2);line-height:1.8}
 .visit__l a{color:var(--blue)}
 /* navy cta */
-.navy{background:var(--ink);color:var(--bg);text-align:center;padding:44px 24px 40px;border-radius:14px;margin-block:var(--sy)}
+.navy{background:var(--ink);color:var(--bg);text-align:center;padding:44px 24px 40px;border-radius:14px;margin-block:0}
 .navy .h2{color:var(--bg)}
 .navy .lede{color:rgba(244,235,221,.8);margin:12px auto 24px}
 .navy .btn--solid{background:var(--bg);color:var(--ink);border-color:var(--bg)}
@@ -259,6 +261,7 @@ html.lang-en .cine__line{font-family:'Inter',sans-serif;font-weight:700;letter-s
  .cine__frame{aspect-ratio:3/4}
  .cine__line{padding:26px 24px}
  .cards--3{grid-template-columns:repeat(3,1fr)}
+ .cards--2{grid-template-columns:repeat(2,1fr)}
  .cards--4{grid-template-columns:repeat(4,1fr)}
 }
 </style><style>
@@ -322,7 +325,7 @@ html.lang-en .cine__line{font-family:'Inter',sans-serif;font-weight:700;letter-s
 </div>
 <div class="menu" id="mobmenu" hidden><a href="/"><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="/about/"><span class="ar">عن العيادة</span><span class="en">About</span></a><a href="/services/"><span class="ar">التخصصات</span><span class="en">Specialties</span></a><a href="/doctors/"><span class="ar">الأطباء</span><span class="en">Doctors</span></a><a href="/facilities/"><span class="ar">المرافق</span><span class="en">Facilities</span></a><a href="/contact/"><span class="ar">تواصل معنا</span><span class="en">Contact</span></a><a class="menu__cta" href="/book/"><span class="ar">احجز موعدك</span><span class="en">Book your visit</span></a></div>
 </header>
-<main id="main"><section class="banner"><div class="wrap banner__in"><h1 class="h1"><span class="ar">صور العيادة</span><span class="en">The clinic in pictures</span></h1><p class="lede"><span class="ar">صور من العيادة.</span><span class="en">Photographs from the clinic.</span></p></div></section><section class="sec"><div class="wrap"><div class="cards cards--3"></div></div></section><section class="sec"><div class="wrap"><div class="navy">
+<main id="main"><section class="banner"><div class="wrap banner__in"><h1 class="h1"><span class="ar">صور العيادة</span><span class="en">The clinic in pictures</span></h1><p class="lede"><span class="ar">صور من العيادة.</span><span class="en">Photographs from the clinic.</span></p></div></section><section class="sec"><div class="wrap"><div class="cards cards--3"></div></div></section><section class="sec sec--cta"><div class="wrap"><div class="navy">
   <h2 class="h2"><span class="ar">زيارتك تبدأ بحجز</span><span class="en">Your visit starts with a booking</span></h2><p class="lede"><span class="ar">اختر اليوم والساعة المناسبين.</span><span class="en">Choose the day and hour that suit you.</span></p><a class="btn btn--solid" href="/book/"><span class="ar">احجز موعدك</span><span class="en">Book your visit</span></a>
 </div></div></section></main>
 <footer class="ft"><div class="wrap ft__in">

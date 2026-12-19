@@ -69,6 +69,8 @@ html.lang-en .ar{display:none!important}
 .wrap{width:100%;max-width:var(--mw);margin:0 auto;padding-inline:var(--pad)}
 .sec{padding-block:var(--sy)}
 .sec--tint{background:var(--bg2)}
+.sec--cta{padding-top:0}
+.banner + .sec{padding-top:44px}
 h1,.h1,h2,.h2,h3,.h3,.brand__wm,.stat__n,.doc__n{font-family:'Cairo','Inter',sans-serif;font-weight:800;line-height:1.24;letter-spacing:0}
 html.lang-en h1,html.lang-en .h1,html.lang-en h2,html.lang-en .h2,html.lang-en h3,html.lang-en .h3,
 html.lang-en .brand__wm,html.lang-en .stat__n,html.lang-en .doc__n{
@@ -174,7 +176,7 @@ html.lang-en .doc__mono{font-family:'Inter',sans-serif;font-size:13px;letter-spa
 .visit__l{display:grid;gap:8px;font-size:15px;color:var(--ink2);line-height:1.8}
 .visit__l a{color:var(--blue)}
 /* navy cta */
-.navy{background:var(--ink);color:var(--bg);text-align:center;padding:44px 24px 40px;border-radius:14px;margin-block:var(--sy)}
+.navy{background:var(--ink);color:var(--bg);text-align:center;padding:44px 24px 40px;border-radius:14px;margin-block:0}
 .navy .h2{color:var(--bg)}
 .navy .lede{color:rgba(244,235,221,.8);margin:12px auto 24px}
 .navy .btn--solid{background:var(--bg);color:var(--ink);border-color:var(--bg)}
@@ -259,6 +261,7 @@ html.lang-en .cine__line{font-family:'Inter',sans-serif;font-weight:700;letter-s
  .cine__frame{aspect-ratio:3/4}
  .cine__line{padding:26px 24px}
  .cards--3{grid-template-columns:repeat(3,1fr)}
+ .cards--2{grid-template-columns:repeat(2,1fr)}
  .cards--4{grid-template-columns:repeat(4,1fr)}
 }
 </style><style>
@@ -322,27 +325,27 @@ html.lang-en .cine__line{font-family:'Inter',sans-serif;font-weight:700;letter-s
 </div>
 <div class="menu" id="mobmenu" hidden><a href="/"><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="/about/"><span class="ar">عن العيادة</span><span class="en">About</span></a><a href="/services/" class="on"><span class="ar">التخصصات</span><span class="en">Specialties</span></a><a href="/doctors/"><span class="ar">الأطباء</span><span class="en">Doctors</span></a><a href="/facilities/"><span class="ar">المرافق</span><span class="en">Facilities</span></a><a href="/contact/"><span class="ar">تواصل معنا</span><span class="en">Contact</span></a><a class="menu__cta" href="/book/"><span class="ar">احجز موعدك</span><span class="en">Book your visit</span></a></div>
 </header>
-<main id="main"><section class="banner"><div class="wrap banner__in"><h1 class="h1"><span class="ar">التخصصات والخدمات</span><span class="en">Specialties and services</span></h1><p class="lede"><span class="ar">عشر تخصصات تحت سقف واحد. افتح التخصص لتقرأ ما يقدمه، ثم احجز مع طبيبه.</span><span class="en">Ten specialties under one roof. Open a specialty to read what it covers, then book with its doctor.</span></p></div></section><section class="sec"><div class="wrap"><div class="svc"><a class="svc__r" href="/book/"><span class="svc__n">٠١</span><span class="svc__b">
-  <span class="svc__t"><span class="ar">نساء وتوليد</span><span class="en">Obstetrics & gynaecology</span></span><span class="svc__e">Obstetrics & gynaecology</span><span class="svc__d"><span class="ar">متابعة الحمل والولادة، والمتابعة الدورية بعد الولادة.</span><span class="en">Pregnancy and postnatal follow-up.</span></span></span>
-  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n">٠٢</span><span class="svc__b">
-  <span class="svc__t"><span class="ar">طب الأجنة (4D)</span><span class="en">Fetal medicine (4D)</span></span><span class="svc__e">Fetal medicine (4D)</span><span class="svc__d"><span class="ar">أشعة الأجنة رباعية الأبعاد ومتابعة نمو الجنين.</span><span class="en">4D fetal scans and growth follow-up.</span></span></span>
-  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n">٠٣</span><span class="svc__b">
-  <span class="svc__t"><span class="ar">الباطنة والغدد الصماء</span><span class="en">Internal medicine & endocrinology</span></span><span class="svc__e">Internal medicine & endocrinology</span><span class="svc__d"><span class="ar">الباطنة والغدد الصماء، ومتابعة التحاليل الدورية.</span><span class="en">Internal medicine, endocrinology and regular labs.</span></span></span>
-  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n">٠٤</span><span class="svc__b">
-  <span class="svc__t"><span class="ar">الصحة النفسية</span><span class="en">Mental health</span></span><span class="svc__e">Mental health</span><span class="svc__d"><span class="ar">جلسات نفسية هادئة وسرية، وقياسات نفسية معتمدة.</span><span class="en">Private psychological sessions and standardised assessment.</span></span></span>
-  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n">٠٥</span><span class="svc__b">
-  <span class="svc__t"><span class="ar">الأمراض الروماتيزمية والمناعية</span><span class="en">Rheumatology & immunology</span></span><span class="svc__e">Rheumatology & immunology</span><span class="svc__d"><span class="ar">الأمراض الروماتيزمية والمناعية ومتابعتها.</span><span class="en">Rheumatic and immune conditions, and their follow-up.</span></span></span>
-  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n">٠٦</span><span class="svc__b">
-  <span class="svc__t"><span class="ar">رسم الأعصاب وتخطيط العضلات</span><span class="en">Neurophysiology & EMG</span></span><span class="svc__e">Neurophysiology & EMG</span><span class="svc__d"><span class="ar">رسم الأعصاب وتخطيط العضلات داخل العيادة.</span><span class="en">Nerve conduction studies and EMG in the clinic.</span></span></span>
-  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n">٠٧</span><span class="svc__b">
-  <span class="svc__t"><span class="ar">أطفال ورضاعة طبيعية</span><span class="en">Paediatrics & breastfeeding</span></span><span class="svc__e">Paediatrics & breastfeeding</span><span class="svc__d"><span class="ar">متابعة الطفل والنمو والرضاعة الطبيعية.</span><span class="en">Child growth, development and breastfeeding.</span></span></span>
-  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n">٠٨</span><span class="svc__b">
-  <span class="svc__t"><span class="ar">قياسات نفسية</span><span class="en">Psychological assessment</span></span><span class="svc__e">Psychological assessment</span><span class="svc__d"><span class="ar">قياسات واختبارات نفسية معتمدة.</span><span class="en">Standardised psychological measures and tests.</span></span></span>
-  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n">٠٩</span><span class="svc__b">
-  <span class="svc__t"><span class="ar">جراحات السمنة والثدى وتنسيق القوام</span><span class="en">Obesity, breast & body contouring surgery</span></span><span class="svc__e">Obesity, breast & body contouring surgery</span><span class="svc__d"><span class="ar">استشارات جراحات السمنة والثدي وتنسيق القوام.</span><span class="en">Obesity, breast and body contouring surgery consultations.</span></span></span>
-  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n">١٠</span><span class="svc__b">
-  <span class="svc__t"><span class="ar">التغذية العلاجية</span><span class="en">Clinical nutrition</span></span><span class="svc__e">Clinical nutrition</span><span class="svc__d"><span class="ar">خطة تغذية عملية تتابع معك خطوة بخطوة.</span><span class="en">A practical nutrition plan, followed up with you.</span></span></span>
-  <span class="svc__go" aria-hidden="true">←</span></a></div></div></section><section class="sec"><div class="wrap"><div class="navy">
+<main id="main"><section class="banner"><div class="wrap banner__in"><h1 class="h1"><span class="ar">التخصصات والخدمات</span><span class="en">Specialties and services</span></h1><p class="lede"><span class="ar">عشر تخصصات تحت سقف واحد. افتح التخصص لتقرأ ما يقدمه، ثم احجز مع طبيبه.</span><span class="en">Ten specialties under one roof. Open a specialty to read what it covers, then book with its doctor.</span></p></div></section><section class="sec"><div class="wrap"><div class="svc"><a class="svc__r" href="/book/"><span class="svc__n"><span class="ar">٠١</span><span class="en">01</span></span><span class="svc__b">
+  <span class="svc__t"><span class="ar">نساء وتوليد</span><span class="en">Obstetrics & gynaecology</span></span><span class="svc__e"><span class="ar">Obstetrics & gynaecology</span></span><span class="svc__d"><span class="ar">متابعة الحمل والولادة، والمتابعة الدورية بعد الولادة.</span><span class="en">Pregnancy and postnatal follow-up.</span></span></span>
+  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n"><span class="ar">٠٢</span><span class="en">02</span></span><span class="svc__b">
+  <span class="svc__t"><span class="ar">طب الأجنة (4D)</span><span class="en">Fetal medicine (4D)</span></span><span class="svc__e"><span class="ar">Fetal medicine (4D)</span></span><span class="svc__d"><span class="ar">أشعة الأجنة رباعية الأبعاد ومتابعة نمو الجنين.</span><span class="en">4D fetal scans and growth follow-up.</span></span></span>
+  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n"><span class="ar">٠٣</span><span class="en">03</span></span><span class="svc__b">
+  <span class="svc__t"><span class="ar">الباطنة والغدد الصماء</span><span class="en">Internal medicine & endocrinology</span></span><span class="svc__e"><span class="ar">Internal medicine & endocrinology</span></span><span class="svc__d"><span class="ar">الباطنة والغدد الصماء، ومتابعة التحاليل الدورية.</span><span class="en">Internal medicine, endocrinology and regular labs.</span></span></span>
+  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n"><span class="ar">٠٤</span><span class="en">04</span></span><span class="svc__b">
+  <span class="svc__t"><span class="ar">الصحة النفسية</span><span class="en">Mental health</span></span><span class="svc__e"><span class="ar">Mental health</span></span><span class="svc__d"><span class="ar">جلسات نفسية هادئة وسرية، وقياسات نفسية معتمدة.</span><span class="en">Private psychological sessions and standardised assessment.</span></span></span>
+  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n"><span class="ar">٠٥</span><span class="en">05</span></span><span class="svc__b">
+  <span class="svc__t"><span class="ar">الأمراض الروماتيزمية والمناعية</span><span class="en">Rheumatology & immunology</span></span><span class="svc__e"><span class="ar">Rheumatology & immunology</span></span><span class="svc__d"><span class="ar">الأمراض الروماتيزمية والمناعية ومتابعتها.</span><span class="en">Rheumatic and immune conditions, and their follow-up.</span></span></span>
+  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n"><span class="ar">٠٦</span><span class="en">06</span></span><span class="svc__b">
+  <span class="svc__t"><span class="ar">رسم الأعصاب وتخطيط العضلات</span><span class="en">Neurophysiology & EMG</span></span><span class="svc__e"><span class="ar">Neurophysiology & EMG</span></span><span class="svc__d"><span class="ar">رسم الأعصاب وتخطيط العضلات داخل العيادة.</span><span class="en">Nerve conduction studies and EMG in the clinic.</span></span></span>
+  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n"><span class="ar">٠٧</span><span class="en">07</span></span><span class="svc__b">
+  <span class="svc__t"><span class="ar">أطفال ورضاعة طبيعية</span><span class="en">Paediatrics & breastfeeding</span></span><span class="svc__e"><span class="ar">Paediatrics & breastfeeding</span></span><span class="svc__d"><span class="ar">متابعة الطفل والنمو والرضاعة الطبيعية.</span><span class="en">Child growth, development and breastfeeding.</span></span></span>
+  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n"><span class="ar">٠٨</span><span class="en">08</span></span><span class="svc__b">
+  <span class="svc__t"><span class="ar">قياسات نفسية</span><span class="en">Psychological assessment</span></span><span class="svc__e"><span class="ar">Psychological assessment</span></span><span class="svc__d"><span class="ar">قياسات واختبارات نفسية معتمدة.</span><span class="en">Standardised psychological measures and tests.</span></span></span>
+  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n"><span class="ar">٠٩</span><span class="en">09</span></span><span class="svc__b">
+  <span class="svc__t"><span class="ar">جراحات السمنة والثدى وتنسيق القوام</span><span class="en">Obesity, breast & body contouring surgery</span></span><span class="svc__e"><span class="ar">Obesity, breast & body contouring surgery</span></span><span class="svc__d"><span class="ar">استشارات جراحات السمنة والثدي وتنسيق القوام.</span><span class="en">Obesity, breast and body contouring surgery consultations.</span></span></span>
+  <span class="svc__go" aria-hidden="true">←</span></a><a class="svc__r" href="/book/"><span class="svc__n"><span class="ar">١٠</span><span class="en">10</span></span><span class="svc__b">
+  <span class="svc__t"><span class="ar">التغذية العلاجية</span><span class="en">Clinical nutrition</span></span><span class="svc__e"><span class="ar">Clinical nutrition</span></span><span class="svc__d"><span class="ar">خطة تغذية عملية تتابع معك خطوة بخطوة.</span><span class="en">A practical nutrition plan, followed up with you.</span></span></span>
+  <span class="svc__go" aria-hidden="true">←</span></a></div></div></section><section class="sec sec--cta"><div class="wrap"><div class="navy">
   <h2 class="h2"><span class="ar">لم تتأكد من التخصص المناسب؟</span><span class="en">Not sure which specialty fits?</span></h2><p class="lede"><span class="ar">راسلنا على واتساب واشرح لنا الأمر باختصار، وسنرشدك إلى التخصص والطبيب.</span><span class="en">Message us on WhatsApp with a short description, and we will guide you to the right specialty and doctor.</span></p><a class="btn btn--solid" href="/book/"><span class="ar">احجز موعدك</span><span class="en">Book your visit</span></a>
 </div></div></section></main>
 <footer class="ft"><div class="wrap ft__in">
