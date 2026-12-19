@@ -305,6 +305,7 @@ html:not(.lang-en) .nav a{font-family:'Cairo',sans-serif;font-size:14px;letter-s
 .hero__arch{position:relative;width:min(100%,430px);margin:0 auto}
 .arch{position:relative;border-radius:999px 999px 10px 10px;overflow:hidden;aspect-ratio:1/1.55;background:var(--ink-soft)}
 .arch>img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.arch__init{font-family:var(--serif);font-size:52px;color:var(--gold);letter-spacing:.04em;display:grid;place-items:center;height:100%}
 .arch>.ph{margin:0;height:100%}
 .arch--line::before{content:"";position:absolute;inset:-15px -15px 0;border:1px solid rgba(217,185,120,.55);border-bottom:0;border-radius:999px 999px 0 0;pointer-events:none}
 .arch__lbl{position:absolute;inset-inline:0;bottom:18px;text-align:center;font-family:'Inter',sans-serif;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(244,235,221,.8);font-weight:600}
@@ -343,8 +344,8 @@ html:not(.lang-en) .mq__i{font-family:'Cairo',sans-serif;font-size:14px;letter-s
 html:not(.lang-en) .sp__n{font-family:'Cairo',sans-serif;font-size:14px;font-weight:600}
 .sp__t{font-family:var(--serif);font-size:clamp(16px,1.5vw,20px);line-height:1.25;color:var(--ink)}
 html:not(.lang-en) .sp__t{font-family:'Cairo',sans-serif;font-weight:700;font-size:17px}
-.sp__c{font-family:'Inter',sans-serif;font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2);font-weight:700;text-align:end}
-html:not(.lang-en) .sp__c{font-family:'Cairo',sans-serif;letter-spacing:0;font-size:11.5px;font-weight:600;text-transform:none}
+.sp__c{font-family:'Inter',sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);font-weight:700;text-align:end}
+html:not(.lang-en) .sp__c{font-family:'Cairo',sans-serif;letter-spacing:0;font-size:13px;font-weight:700;text-transform:none;color:var(--ink2)}
 /* arches section */
 .places{display:grid;gap:30px}
 .places__txt{max-width:40ch}
@@ -367,7 +368,7 @@ html:not(.lang-en) .sp__c{font-family:'Cairo',sans-serif;letter-spacing:0;font-s
 .dband__h{font-size:clamp(28px,3.4vw,44px);color:var(--bg);margin-bottom:32px;max-width:24ch}
 .dgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .dcard{display:block}
-.dcard .arch{aspect-ratio:1/1.3;border-radius:999px 999px 6px 6px;background:linear-gradient(160deg,#1E304C,#152540);display:grid;place-items:center;border:1px solid rgba(217,185,120,.28)}
+.dcard .arch{place-items:center;aspect-ratio:1/1.3;border-radius:999px 999px 6px 6px;background:linear-gradient(160deg,#1E304C,#152540);display:grid;place-items:center;border:1px solid rgba(217,185,120,.28)}
 .dcard .arch__init{font-family:var(--serif);font-size:44px;color:var(--gold);letter-spacing:.02em}
 .dcard__n{font-family:var(--serif);font-size:17px;color:var(--bg);margin-top:12px}
 html:not(.lang-en) .dcard__n{font-family:'Cairo',sans-serif;font-weight:700;font-size:16px}
@@ -382,7 +383,7 @@ html:not(.lang-en) .dcard__s{font-family:'Cairo',sans-serif;letter-spacing:0;fon
 .close__p{color:rgba(244,235,221,.78);font-size:15.5px;font-weight:400;max-width:36ch;margin-bottom:26px}
 /* footer navy */
 .ft{background:var(--ink);color:var(--bg);border-top:1px solid rgba(217,185,120,.35);padding:56px 0 22px;margin-top:0}
-.ft__logo-card{display:inline-flex;background:var(--bg);border-radius:6px;padding:10px 14px}
+.ft__logo-card{display:inline-flex;width:max-content;background:var(--bg);border-radius:6px;padding:10px 14px}
 .ft__logo-card img{height:40px;width:auto}
 .ft__tag{color:rgba(244,235,221,.7);font-size:14px;font-weight:400;line-height:1.8;max-width:34ch}
 .ft__col h3{font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(244,235,221,.62);font-weight:700;margin-bottom:12px}
@@ -410,6 +411,54 @@ html:not(.lang-en) .ft__col h3{font-family:'Cairo',sans-serif;font-size:13px;let
  .dgrid{grid-template-columns:repeat(4,1fr);gap:22px}
  .close{grid-template-columns:1fr auto;align-items:end}
  .ft__in{grid-template-columns:1.6fr 1fr 1fr;gap:52px;align-items:start}
+}
+
+/* editorial inner pages */
+.phead{background:var(--ink);color:var(--bg);padding-block:42px 0;overflow:hidden}
+.phead__in{display:grid;gap:26px;align-items:end;padding-bottom:40px}
+.phead__txt .eyebrow{color:var(--pink)}
+.phead__h{font-family:var(--serif);font-weight:500;font-size:clamp(40px,6vw,86px);line-height:.96;letter-spacing:-.02em;color:var(--bg);margin-top:12px}
+html:not(.lang-en) .phead__h{font-family:'Cairo',sans-serif;font-weight:800;font-size:clamp(32px,4.6vw,58px);line-height:1.16;letter-spacing:0}
+.phead__p{color:rgba(244,235,221,.82);font-size:16px;line-height:1.85;max-width:46ch;margin-top:18px;font-weight:400}
+.phead__media .arch{aspect-ratio:1/1.2;max-width:340px;background:#16253B}
+.sp__d{display:block;font-size:14px;line-height:1.7;color:var(--ink2);margin-top:8px;max-width:54ch;font-weight:400}
+.dcard--full .dcard__w{font-family:'Inter',sans-serif;font-size:11.5px;letter-spacing:.06em;text-transform:none;color:rgba(244,235,221,.82);margin-top:9px;font-weight:500}
+html:not(.lang-en) .dcard--full .dcard__w{font-family:'Cairo',sans-serif;font-size:13px;letter-spacing:0;text-transform:none;font-weight:500;color:rgba(244,235,221,.82)}
+.hrs{list-style:none;margin:0;padding:0}
+.hrs li{display:flex;justify-content:space-between;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);font-size:15.5px;font-weight:600}
+.hrs li:first-child{border-top:1px solid var(--line)}
+.hrs li span:last-child{font-family:'Inter',sans-serif;color:var(--ink2);font-weight:600;letter-spacing:.02em}
+.gal{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.gal figure{margin:0}
+.gal .arch{aspect-ratio:1/1.25;background:#16253B}
+.gal__l{font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);margin-top:10px;font-weight:700}
+html:not(.lang-en) .gal__l{font-family:'Cairo',sans-serif;font-size:12.5px;letter-spacing:0;text-transform:none;font-weight:600}
+.crow{display:grid;grid-template-columns:auto 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.crow:first-child{border-top:1px solid var(--line)}
+.crow__n{font-family:var(--serif);font-size:26px;color:var(--pink);line-height:1}
+.crow__h{font-size:19px;margin-bottom:6px}
+.crow__p{font-size:15px;color:var(--ink2);line-height:1.8;font-weight:400}
+.crow__p a{color:var(--ink);text-decoration:underline;text-decoration-color:rgba(217,185,120,.9);text-underline-offset:4px}
+.fld{display:block}
+.fld>span{display:block;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--ink2);margin-bottom:7px}
+.fld input,.fld textarea{background:#fff;border:1px solid rgba(16,29,50,.22);border-radius:2px;padding:14px 16px;font:inherit;font-size:15px;font-weight:500;color:var(--ink);width:100%}
+.fld input:focus,.fld textarea:focus{outline:2px solid var(--pink);outline-offset:1px;border-color:var(--ink)}
+.bk2{display:grid;gap:34px}
+.gal--col{grid-template-columns:1fr!important}
+.gal--col .arch{aspect-ratio:1/1.15}
+.gal--col .arch--sq{aspect-ratio:1/1;border-radius:4px}
+.step{display:grid;grid-template-columns:auto 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.step:first-child{border-top:1px solid var(--line)}
+.step__n{font-family:var(--serif);font-size:22px;color:var(--pink);line-height:1}
+.step__t{font-size:16.5px;margin-bottom:5px}
+.step__p{font-size:14.5px;color:var(--ink2);line-height:1.75;font-weight:400}
+@media (min-width:900px){
+ .phead__in{grid-template-columns:1fr .52fr;gap:56px;align-items:end}
+ .gal{grid-template-columns:repeat(3,1fr)}
+ .gal--col{grid-template-columns:1fr!important}
+ .dgrid--wide{grid-template-columns:repeat(4,1fr);gap:22px}
+ .bk2{grid-template-columns:1fr .92fr;gap:64px;align-items:start}
+ .crow{padding:26px 0}
 }
 
 /* motion */
@@ -502,17 +551,22 @@ html:not(.lang-en) .ft__col h3{font-family:'Cairo',sans-serif;font-size:13px;let
 </div>
 <div class="menu" id="mobmenu" hidden><a href="/"><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="/about/"><span class="ar">عن العيادة</span><span class="en">About</span></a><a href="/services/"><span class="ar">التخصصات</span><span class="en">Specialties</span></a><a href="/doctors/" class="on"><span class="ar">الأطباء</span><span class="en">Doctors</span></a><a href="/facilities/"><span class="ar">المرافق</span><span class="en">Facilities</span></a><a href="/contact/"><span class="ar">تواصل معنا</span><span class="en">Contact</span></a><a class="menu__cta" href="/book/"><span class="ar">احجز موعدك</span><span class="en">Book your visit</span></a></div>
 </header>
-<main id="main"><section class="banner"><div class="wrap banner__in">
-  <p class="eyebrow"><span class="ar">أطفال ورضاعة طبيعية</span><span class="en">Paediatrics & breastfeeding</span></p><h1 class="h1"><span class="ar">د. شيماء نور الدين</span><span class="en">Dr. Shaimaa Nour El-Din</span></h1><p class="lede"><span class="ar">استشارى أطفال ورضاعة طبيعية</span><span class="en">Consultant in paediatrics & breastfeeding</span></p></div></section>
-<section class="sec"><div class="wrap" style="display:grid;gap:24px;max-width:560px">
-  <h2 class="h3"><span class="ar">مواعيد العيادة</span><span class="en">Clinic hours</span></h2>
-  <ul class="hours" style="list-style:none;padding:0;margin:0"><li><span><span class="ar">الاثنين</span><span class="en">Monday</span></span><span dir="ltr">٢ م</span></li><li><span><span class="ar">الخميس</span><span class="en">Thursday</span></span><span dir="ltr">٢ م</span></li></ul>
-  <p class="p"><span class="ar">الحجز مسبق لكل زيارة. اختر اليوم والساعة، ونراجع الطلب ونتصل بك على نفس الرقم للتأكيد.</span><span class="en">Every visit is booked in advance. Choose the day and hour, and we will call you on the same number to confirm.</span></p>
-  <div style="display:flex;gap:10px;flex-wrap:wrap">
-    <a class="btn btn--solid" href="/book/"><span class="ar">احجز مع الطبيب</span><span class="en">Book with this doctor</span></a><a class="btn btn--ghost" href="/doctors/"><span class="ar">كل الأطباء</span><span class="en">All doctors</span></a>
+<main id="main"><section class="phead"><div class="wrap phead__in">
+  <div class="phead__txt"><p class="eyebrow"><span class="ar">أطفال ورضاعة طبيعية</span><span class="en">Paediatrics & breastfeeding</span></p><h1 class="phead__h"><span class="ar">د. شيماء نور الدين</span><span class="en">Dr. Shaimaa Nour El-Din</span></h1><p class="phead__p"><span class="ar">استشارى أطفال ورضاعة طبيعية</span><span class="en">Consultant in paediatrics & breastfeeding</span></p></div>
+</div></section><section class="sec"><div class="wrap bk2">
+  <div>
+    <h2 class="h3"><span class="ar">مواعيد العيادة</span><span class="en">Clinic hours</span></h2>
+    <ul class="hrs" style="margin-top:12px"><li><span><span class="ar">الاثنين</span><span class="en">Monday</span></span><span dir="ltr">٢ م</span></li><li><span><span class="ar">الخميس</span><span class="en">Thursday</span></span><span dir="ltr">٢ م</span></li></ul>
+    <p class="p" style="margin-top:20px"><span class="ar">الحجز مسبق لكل زيارة. اختر اليوم والساعة، ونراجع الطلب ونتصل بك على نفس الرقم للتأكيد.</span><span class="en">Every visit is booked in advance. Choose the day and hour, and we will call you on the same number to confirm.</span></p>
+    <p style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap">
+      <a class="btn btn--pill" href="/book/"><span class="ar">احجز مع الطبيب</span><span class="en">Book with this doctor</span> <span aria-hidden="true">→</span></a>
+      <a class="btn btn--outline" href="/doctors/"><span class="ar">كل الأطباء</span><span class="en">All doctors</span></a></p>
   </div>
-</div></section>
-<style>.hours li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}</style></main>
+  <div class="phead__media"><div class="arch arch--line"><span class="arch__init">SN</span></div></div>
+</div></section><section class="sec band--navy"><div class="wrap close">
+  <div><p class="eyebrow"><span class="ar">الحجز</span><span class="en">Booking</span></p><h2 class="close__h"><span class="ar">تعال في الموعد الذي يناسبك</span><span class="en">Come at a time that suits you</span></h2><p class="close__p"><span class="ar">المواعيد المنشورة هي مواعيد العيادة، والدخول بأسبقية الحضور.</span><span class="en">The hours here are the clinic's hours, and patients are seen in order of arrival.</span></p></div>
+  <p><a class="btn btn--pill" href="/book/"><span class="ar">احجز موعدك</span><span class="en">Book your visit</span> <span aria-hidden="true">→</span></a></p>
+</div></section></main>
 <footer class="ft"><div class="wrap ft__in">
   <div class="ft__brand">
     <span class="ft__logo-card"><img class="ft__logo" src="/img/logo-femme-colour.png" alt="La Femme Clinics" width="1280" height="479"></span>
