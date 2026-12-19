@@ -1553,6 +1553,34 @@ html[lang="en"] .wl__k{letter-spacing:.11em;font-size:9px}
   .hero__media img{filter:brightness(1.26) contrast(1.05) saturate(1.04)}
 }
 
+/* ============================================================
+   19 Dec, second pass: a real header bar instead of a floating
+   pill over the content, and a photograph that dissolves into
+   the navy instead of ending on a seam
+   ============================================================ */
+@media (max-width:899px){
+  .pill{
+    top:0;left:0;right:0;max-width:none;width:100%;
+    justify-content:center;gap:2px;border-radius:0;
+    padding:calc(7px + env(safe-area-inset-top)) var(--pad) 7px;
+    background:rgba(244,235,221,.975);
+    -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+    border:0;border-bottom:1px solid rgba(16,29,50,.09);
+    box-shadow:0 8px 22px rgba(16,29,50,.12);
+    opacity:0;transform:translateY(-100%);pointer-events:none;
+  }
+  .pill.on{opacity:1;transform:none;pointer-events:auto}
+  .pill a{padding:8px 9px}
+  .pill__cta{padding:9px 14px !important}
+
+  /* the arch dissolves into the page, so there is no edge to see */
+  .hero__media{
+    -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 44%,rgba(0,0,0,.62) 66%,rgba(0,0,0,.22) 84%,rgba(0,0,0,0) 97%);
+    mask-image:linear-gradient(180deg,#000 0%,#000 44%,rgba(0,0,0,.62) 66%,rgba(0,0,0,.22) 84%,rgba(0,0,0,0) 97%);
+  }
+  .hero__media::after{display:none}
+}
+
 </style>
 </head>
 <body>
