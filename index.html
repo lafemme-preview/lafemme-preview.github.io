@@ -87,8 +87,11 @@ html.lang-en .p{line-height:1.7}
  padding:16px 28px;border:1px solid transparent;border-radius:3px;cursor:pointer;transition:background .2s,color .2s,border-color .2s;text-align:center}
 .btn--solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .btn--solid:hover{background:#1B2E48;border-color:#1B2E48}
-.btn--ghost{background:transparent;color:var(--ink);border-color:var(--line2)}
-.btn--ghost:hover{border-color:var(--ink)}
+.btn--ghost{background:var(--card);color:var(--ink);border:1.5px solid var(--ink);box-shadow:0 1px 0 rgba(16,29,50,.06)}
+.btn--ghost:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn--ghost:active{transform:translateY(1px)}
+.btn{min-height:50px}
+.btn--solid:active{transform:translateY(1px)}
 .ph{position:relative;overflow:hidden;background:var(--bg2);aspect-ratio:var(--r,4/3);margin:0}
 .ph img{width:100%;height:100%;object-fit:cover;object-position:var(--focus,50% 50%)}
 /* header */
@@ -183,6 +186,8 @@ html.lang-en .doc__mono{font-family:'Inter',sans-serif;font-size:13px;letter-spa
 .navy .btn--pink{background:var(--pink);color:var(--ink);border-color:var(--pink)}
 .navy .btn--pink:hover{background:var(--pink-mid);border-color:var(--pink-mid)}
 /* pillars */
+.why__h{font-weight:800;font-size:clamp(30px,7.2vw,44px);letter-spacing:-.01em;line-height:1.15}
+html.lang-en .why__h{font-family:'Inter',sans-serif;font-weight:700;letter-spacing:-.035em}
 .pillar{background:var(--card);border-top:2px solid var(--pink);border-radius:0 0 12px 12px;padding:26px 24px 24px}
 .svc{display:grid}
 .svc__r{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:start;padding:20px 12px;margin-inline:-12px;
@@ -352,10 +357,9 @@ html.lang-en .cine__line{font-family:'Inter',sans-serif;font-weight:700;letter-s
   <span class="idx__e">Psychological assessment</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#surg"><span class="idx__n"><span class="ar">٠٩</span><span class="en">09</span></span><span class="idx__b"><span class="idx__t"><span class="ar">جراحات السمنة والثدى وتنسيق القوام</span><span class="en">Obesity, breast & body contouring surgery</span></span>
   <span class="idx__e">Obesity, breast & body contouring surgery</span></span><span class="idx__go" aria-hidden="true">←</span></a><a href="/services/#nutrition"><span class="idx__n"><span class="ar">١٠</span><span class="en">10</span></span><span class="idx__b"><span class="idx__t"><span class="ar">التغذية العلاجية</span><span class="en">Clinical nutrition</span></span>
   <span class="idx__e">Clinical nutrition</span></span><span class="idx__go" aria-hidden="true">←</span></a></div>
-  <p style="margin-top:24px"><a class="btn btn--ghost" href="/services/"><span class="ar">كل التخصصات</span><span class="en">All specialties</span></a></p>
+  <p style="margin-top:24px"><a class="btn btn--ghost" href="/services/"><span class="ar">كل التخصصات</span><span class="en">All specialties</span> <span aria-hidden="true" style="margin-inline-start:8px">←</span></a></p>
 </div></section><section class="sec sec--tint"><div class="wrap">
-  <p class="eyebrow"><span class="ar">لماذا لافام</span><span class="en">Why La Femme</span></p>
-  <h2 class="h2" style="max-width:22ch"><span class="ar">طريقة أهدى للعناية</span><span class="en">A calmer way to be cared for</span></h2>
+  <h2 class="h2 why__h" style="max-width:22ch"><span class="ar">ليه عيادة لافام؟</span><span class="en">Why La Femme?</span></h2>
   <div class="cards cards--3" style="margin-top:24px">
     <div class="pillar rv"><h3 class="h3"><span class="ar">عشر تخصصات تحت سقف واحد</span><span class="en">Ten specialties under one roof</span></h3>
       <p class="p" style="margin-top:10px"><span class="ar">الحمل والولادة، طب الأجنة، الباطنة والغدد، الصحة النفسية، الأطفال والتغذية، الجراحة والأعصاب.</span><span class="en">Pregnancy and birth, fetal medicine, internal medicine and endocrinology, mental health, children and nutrition, surgery and neurophysiology.</span></p></div>
