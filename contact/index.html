@@ -285,11 +285,11 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
 .sp{background:var(--ivory-200);border-top:1px solid var(--rule)}
 .sp__in{display:grid;grid-template-columns:repeat(6,1fr);max-width:1320px;margin:0 auto;
   padding:0 clamp(6px,2vw,24px)}
-.sp__i{display:flex;flex-direction:column;align-items:center;gap:9px;padding:20px 6px 18px;
+.sp__i{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:9px;padding:20px 6px 18px;min-height:104px;
   border-inline-start:1px solid var(--rule);text-align:center;transition:background .2s var(--ease)}
 .sp__i:first-child{border-inline-start:0}
 .sp__i .ic{width:26px;height:26px;color:var(--navy);transition:transform .22s var(--ease),color .22s var(--ease)}
-.sp__i span{font-size:10.5px;line-height:1.4;color:var(--ink-2)}
+.sp__i span{font-size:10.5px;line-height:1.35;color:var(--ink-2)}
 .sp__i:hover{background:var(--ivory-100)}
 .sp__i:hover .ic{transform:translateY(-2px);color:var(--navy-600)}
 
@@ -346,10 +346,15 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
 .doc .ph{border-radius:0;border:0;border-bottom:1px solid var(--rule)}
 
 /* --- page banner ---------------------------------------------------- */
-.banner{position:relative;background:var(--ivory-200);padding:clamp(26px,4vw,52px) 0 clamp(20px,2.8vw,32px);overflow:hidden}
-.banner .wrap{position:relative;z-index:2}
-.banner h1{margin:0;font-size:clamp(28px,3.8vw,44px);line-height:1.2}
-.banner p{margin:12px 0 0;font-size:clamp(12.5px,1.5vw,15px);color:var(--ink-2);max-width:46ch}
+.banner{position:relative;background:var(--navy);color:var(--ivory);overflow:hidden;
+  min-height:clamp(180px,21vw,260px);display:flex;align-items:center}
+.banner__bg{position:absolute;inset:0}
+.banner__bg .ph{position:absolute;inset:0;aspect-ratio:auto;height:100%;border:0;border-radius:0}
+.banner__scrim{position:absolute;inset:0;
+  background:linear-gradient(to left,rgba(16,29,50,.88) 0%,rgba(16,29,50,.66) 46%,rgba(16,29,50,.34) 100%)}
+.banner__in{position:relative;z-index:2;width:100%;padding-block:clamp(30px,4vw,54px)}
+.banner h1{margin:0;font-size:clamp(28px,3.8vw,44px);line-height:1.2;color:var(--ivory)}
+.banner p{margin:12px 0 0;font-size:clamp(12.5px,1.5vw,15px);color:rgba(244,235,221,.86);max-width:46ch}
 .banner i{display:block;width:54px;height:2px;background:var(--pink);margin-top:18px}
 .banner__wave{position:absolute;inset-inline:0;bottom:-1px;height:38px;z-index:1}
 .banner__wave svg{display:block;width:100%;height:100%}
@@ -515,8 +520,8 @@ body.leaving .pg{opacity:0;transform:translateY(-4px);transition:opacity .18s va
   <button class="hd__burger" type="button" aria-label="القائمة" aria-expanded="false"><span></span></button>
 </div></header>
 <main class="pg">
-<section class="banner">
-  <div class="wrap">
+<section class="banner"><div class="banner__bg"><figure class="ph " style="--r:16/5;--focus:50% 45%"><img src="/img/clinic-corridor.jpg" alt="عيادات لا فيم" loading="eager" fetchpriority="high" decoding="async"></figure></div><div class="banner__scrim" aria-hidden="true"></div>
+  <div class="wrap banner__in">
     <h1><span class="ar">تواصل معنا</span><span class="en">Contact Us</span></h1>
     <p><span class="ar">اتصل أو راسلنا على واتساب، أو تعال إلى العيادة في محطة الرمل.</span><span class="en">Call or message us on WhatsApp, or come to the clinic in Raml Station.</span></p>
     <i aria-hidden="true"></i>
