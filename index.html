@@ -50,7 +50,7 @@
 :root{
  --bg:#F4EBDD; --bg2:#EFE3D2; --card:#FCF7EF; --ink:#101D32; --ink2:#46536A; --line:#E0D2BB; --line2:#C6B49A;
  --gold:#D9B978; --pink:#EFA0C0; --pink-soft:#F7D9E5; --pink-mid:#F0C4D6; --blue:#0878B9;
- --t-hero:clamp(35px,9.2vw,62px); --t-h1:clamp(30px,7.4vw,48px); --t-h2:clamp(26px,6.4vw,40px);
+ --t-hero:clamp(31px,8.4vw,58px); --t-h1:clamp(30px,7.4vw,48px); --t-h2:clamp(26px,6.4vw,40px);
  --t-h3:clamp(19px,4.6vw,24px); --t-lede:17.5px; --t-body:16.5px; --t-small:14px; --t-label:11.5px;
  --sy:64px; --pad:20px; --mw:1240px;
 }
@@ -113,7 +113,8 @@ html.lang-en .p{line-height:1.7}
 .hero__in{display:grid}
 .hero__txt{padding:38px var(--pad) 32px;position:relative}
 .hero__tag{font-size:var(--t-label);font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);opacity:.9;margin-bottom:18px}
-.hero .h1{color:var(--ink);font-size:var(--t-hero);font-weight:800;line-height:1.2;max-width:14ch;letter-spacing:-.005em}
+.hero .h1{color:var(--ink);font-size:var(--t-hero);font-weight:800;line-height:1.22;letter-spacing:-.005em}
+.hero .h1 .ln{display:block}
 html.lang-en .hero .h1{max-width:13ch;font-weight:700;letter-spacing:-.035em;line-height:1.02}
 .hero .lede{color:var(--ink);opacity:.86;margin-top:18px;max-width:44ch;font-weight:500}
 .hero__acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
@@ -162,9 +163,9 @@ html.lang-en .doc__mono{font-family:'Inter',sans-serif;font-size:13px;letter-spa
 .doc__acts{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
 .doc__acts .btn{padding:11px 15px;font-size:12.5px;flex:1 1 auto}
 /* banner */
-.banner{position:relative;background:var(--bg2);padding-block:44px;overflow:hidden}
-.banner__ph{position:absolute;inset:0;aspect-ratio:auto;opacity:.14}
-.banner__ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--bg2),transparent 65%)}
+.banner{position:relative;background:var(--pink-soft);padding-block:46px;overflow:hidden}
+.banner__ph{position:absolute;inset:0;aspect-ratio:auto;opacity:.10}
+.banner__ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(247,217,229,.55),rgba(247,217,229,.95) 70%)}
 .banner__in{position:relative;z-index:1}
 .banner .lede{margin-top:12px}
 /* visit */
@@ -202,6 +203,9 @@ html.lang-en .cine__line{font-family:'Inter',sans-serif;font-weight:700;letter-s
 .rev{background:var(--pink-mid)}
 .rev .h2{max-width:22ch}
 .rev__note{margin-top:14px;max-width:62ch}
+.rev__one{max-width:660px}
+.rev__pending{display:inline-block;margin-top:20px;padding:8px 14px;border:1px solid rgba(16,29,50,.22);border-radius:2px;
+ font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);opacity:.72}
 .rev__grid{display:grid;gap:12px;margin-top:26px}
 .rev__slot{background:var(--card);border:1px dashed rgba(217,185,120,.95);border-radius:12px;padding:20px 20px 16px;
  display:grid;grid-template-rows:auto 1fr auto;gap:10px;min-height:146px}
@@ -308,11 +312,11 @@ html.lang-en .cine__line{font-family:'Inter',sans-serif;font-weight:700;letter-s
 <main id="main"><section class="hero"><div class="hero__in">
   <div class="hero__txt">
     <p class="hero__tag"><span class="ar">عيادة تخصصية · محطة الرمل، الإسكندرية</span><span class="en">A specialist clinic · Raml Station, Alexandria</span></p>
-    <h1 class="h1"><span class="ar">التميز في الرعاية.. ولمسة من الإنسانية</span><span class="en">Excellence in care, with a human touch</span></h1>
+    <h1 class="h1"><span class="ar"><span class="ln">التميز في الرعاية..</span><span class="ln">ولمسة من الإنسانية</span></span><span class="en"><span class="ln">Excellence in care,</span><span class="ln">with a human touch</span></span></h1>
     <p class="lede"><span class="ar">عشر تخصصات تحت سقف واحد، وأطباء استشاريون، وفريق واحد يعرف تاريخك من أول زيارة لآخر متابعة.</span><span class="en">Ten specialties under one roof, consultant doctors, and one team that knows your history from the first visit to the last follow-up.</span></p>
     <div class="hero__acts"><a class="btn btn--solid" href="/book/"><span class="ar">احجز موعدك</span><span class="en">Book your visit</span></a><a class="btn btn--ghost" href="/doctors/"><span class="ar">الأطباء</span><span class="en">Doctors</span></a></div>
   </div>
-  <div class="hero__ph"><img src="/img/stock-5.jpg" alt="عيادة لافام — محطة الرمل، الإسكندرية" fetchpriority="high" decoding="async"></div>
+  <div class="hero__ph"><img src="/img/hero-room2.jpg" alt="عيادة لافام — محطة الرمل، الإسكندرية" fetchpriority="high" decoding="async"></div>
 </div></section>
 <div class="facts">
   <div><b>١٠</b><span><span class="ar">تخصصات</span><span class="en">specialties</span></span></div>
@@ -351,13 +355,13 @@ html.lang-en .cine__line{font-family:'Inter',sans-serif;font-weight:700;letter-s
     <h2 class="h2"><span class="ar">داخل العيادة</span><span class="en">Inside the clinic</span></h2>
     <p class="lede"><span class="ar">ضوء وهدوء ومساحة تهدأ فيها قبل أن تدخل.</span><span class="en">Light, quiet, and room to settle before you go in.</span></p>
   </div>
-  <div class="cine__frames"><figure class="cine__frame"><img src="/img/stock-1.jpg" alt="Interior in daylight with plants and soft seating" loading="lazy" decoding="async"><span class="cine__grad"></span><figcaption class="cine__line"><span class="ar">هدوء من أول خطوة</span><span class="en">Calm from the first step</span></figcaption></figure><figure class="cine__frame"><img src="/img/stock-2.jpg" alt="Daylight falling across a plaster wall" loading="lazy" decoding="async"><span class="cine__grad"></span><figcaption class="cine__line"><span class="ar">ضوء النهار داخل العيادة</span><span class="en">Daylight indoors</span></figcaption></figure><figure class="cine__frame"><img src="/img/stock-3.jpg" alt="Warm wood, a vase and a chair in soft light" loading="lazy" decoding="async"><span class="cine__grad"></span><figcaption class="cine__line"><span class="ar">تفاصيل صغيرة ترى</span><span class="en">Small details, noticed</span></figcaption></figure></div>
+  <div class="cine__frames"><figure class="cine__frame"><img src="/img/g-room1.jpg" alt="A prepared consulting room with soft daylight" loading="lazy" decoding="async"><span class="cine__grad"></span><figcaption class="cine__line"><span class="ar">غرفة كشف مجهزة</span><span class="en">A prepared consulting room</span></figcaption></figure><figure class="cine__frame"><img src="/img/g-corr.jpg" alt="The clinic corridor in daylight" loading="lazy" decoding="async"><span class="cine__grad"></span><figcaption class="cine__line"><span class="ar">الممر</span><span class="en">The corridor</span></figcaption></figure><figure class="cine__frame"><img src="/img/g-room3.jpg" alt="Equipment in a consulting room, in warm light" loading="lazy" decoding="async"><span class="cine__grad"></span><figcaption class="cine__line"><span class="ar">تجهيز الغرفة</span><span class="en">The room, equipped</span></figcaption></figure></div>
   <div class="wrap"><p class="cine__note"><span class="ar">صور مؤقتة، وستستبدل بصور العيادة.</span><span class="en">Temporary images; the clinic's own photographs replace them.</span></p></div>
-</section><section class="sec rev"><div class="wrap">
+</section><section class="sec rev"><div class="wrap rev__one">
   <p class="eyebrow"><span class="ar">آراء المرضى</span><span class="en">Patient reviews</span></p>
   <h2 class="h2"><span class="ar">كلمات المرضى</span><span class="en">In patients' words</span></h2>
-  <p class="p rev__note"><span class="ar">نجمع كلمات المرضى من تقييماتهم الحقيقية على جوجل، ولا نكتب كلمة بدلا عنهم.</span><span class="en">We gather patients' words from their real Google reviews. We write none in their place.</span></p>
-  <div class="rev__grid"><div class="rev__slot"><span class="rev__q" aria-hidden="true">”</span><p><span class="ar">مساحة محفوظة لكلمة حقيقية من مريض.</span><span class="en">Held for a real review, in a patient's own words.</span></p><em><span class="ar">قيد الجمع</span><span class="en">Being collected</span></em></div><div class="rev__slot"><span class="rev__q" aria-hidden="true">”</span><p><span class="ar">مساحة محفوظة لكلمة حقيقية من مريض.</span><span class="en">Held for a real review, in a patient's own words.</span></p><em><span class="ar">قيد الجمع</span><span class="en">Being collected</span></em></div><div class="rev__slot"><span class="rev__q" aria-hidden="true">”</span><p><span class="ar">مساحة محفوظة لكلمة حقيقية من مريض.</span><span class="en">Held for a real review, in a patient's own words.</span></p><em><span class="ar">قيد الجمع</span><span class="en">Being collected</span></em></div></div>
+  <p class="p rev__note"><span class="ar">نجمع كلمات المرضى من تقييماتهم الحقيقية على جوجل، ولا نكتب كلمة بدلا عنهم. تنشر هنا كما كتبوها، بالاسم الأول.</span><span class="en">We gather patients' words from their real Google reviews, and write none in their place. They appear here as written, under a first name.</span></p>
+  <p class="rev__pending"><span class="ar">قيد الجمع</span><span class="en">Being collected</span></p>
 </div></section><section class="sec"><div class="wrap">
   <p class="eyebrow"><span class="ar">الفريق</span><span class="en">The team</span></p>
   <h2 class="h2" style="margin-bottom:22px"><span class="ar">أطباء العيادة</span><span class="en">The clinic's doctors</span></h2>
@@ -384,7 +388,7 @@ html.lang-en .cine__line{font-family:'Inter',sans-serif;font-weight:700;letter-s
 </div></article></div>
   <p style="margin-top:24px"><a class="btn btn--ghost" href="/doctors/"><span class="ar">كل الأطباء</span><span class="en">All doctors</span></a></p>
 </div></section><section class="sec sec--tint"><div class="wrap visit">
-  <div></div>
+  <div><figure class="ph ph rv" style="--r:4/5"><img src="/img/clinic-corridor.jpg" alt="ممر العيادة — La Femme Clinics" loading="lazy" decoding="async"></figure></div>
   <div>
     <h2 class="visit__h"><span class="ar">زيارتك</span><span class="en">Your visit</span></h2>
     <div class="visit__l">
